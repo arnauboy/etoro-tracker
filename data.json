@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T14:48:57+00:00",
+ "generatedAt": "2026-12-02T06:17:25+00:00",
  "source": "eToro Public API (datos públicos de perfil)",
  "users": [
   {
@@ -168,8 +168,8 @@
      ],
      "sectorTags": [
       "Miscellaneous",
-      "Finance",
-      "Technology Services"
+      "Technology Services",
+      "Finance"
      ],
      "gain": -0.0499,
      "dailyGain": 0.0,
@@ -204,9 +204,9 @@
      "mediumLeveragePct": 0.0,
      "lowLeveragePct": 120.0,
      "longPosPct": 100.0,
-     "topTradedInstrumentId": 1150,
+     "topTradedInstrumentId": 3434,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 21.27,
+     "topTradedInstrumentPct": 22.3,
      "totalTradedInstruments": 21,
      "activeWeeks": 27,
      "firstActivity": "2026-06-01T00:00:00",
@@ -266,9 +266,9 @@
      "mediumLeveragePct": 0.0,
      "lowLeveragePct": 116.17647,
      "longPosPct": 100.0,
-     "topTradedInstrumentId": 1150,
+     "topTradedInstrumentId": 3434,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 20.38,
+     "topTradedInstrumentPct": 19.59,
      "totalTradedInstruments": 27,
      "activeWeeks": 49,
      "firstActivity": "2026-01-01T00:00:00",
@@ -286,12 +286,14 @@
      "aumTier": 1,
      "aumTierDesc": "<$50K",
      "industryTags": [
+      "Investment Trusts Or Mutual Funds",
       "Multi Line Insurance",
       "Packaged Software"
      ],
      "sectorTags": [
-      "Technology Services",
-      "Finance"
+      "Miscellaneous",
+      "Finance",
+      "Technology Services"
      ],
      "gain": -0.1593,
      "dailyGain": 0.0,
@@ -326,9 +328,9 @@
      "mediumLeveragePct": 0.0,
      "lowLeveragePct": 116.01942,
      "longPosPct": 100.0,
-     "topTradedInstrumentId": 1150,
+     "topTradedInstrumentId": 3434,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 20.08,
+     "topTradedInstrumentPct": 19.38,
      "totalTradedInstruments": 27,
      "activeWeeks": 53,
      "firstActivity": "2025-12-01T00:00:00",
@@ -630,6 +632,10 @@
     {
      "month": "2026-11",
      "gain": -0.0732
+    },
+    {
+     "month": "2026-12",
+     "gain": 0.0
     }
    ],
    "yearly": [
@@ -652,10 +658,6 @@
    ],
    "totalGain": 4.900517,
    "equityCurve": [
-    {
-     "date": "2025-10-26",
-     "equity": 1.0
-    },
     {
      "date": "2025-10-27",
      "equity": 1.0342
@@ -2263,58 +2265,44 @@
     "to": "2026-02-23"
    },
    "allocation": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "cashPct": 0.0,
     "cashOfTotalEquityPct": 0.0,
     "assets": [
      {
-      "instrumentId": 7991,
-      "symbol": "PLTR",
-      "name": "Palantir Technologies Inc.",
-      "valuePct": 0.3314,
-      "investedPct": 0.1853
-     },
-     {
       "instrumentId": 3434,
       "symbol": "CSPX.L",
       "name": "iShares Core S&P 500 UCITS ETF",
-      "valuePct": 0.2909,
-      "investedPct": 0.3765
+      "valuePct": 0.3563,
+      "investedPct": 0.462
+     },
+     {
+      "instrumentId": 7991,
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "valuePct": 0.3418,
+      "investedPct": 0.1832
      },
      {
       "instrumentId": 1150,
       "symbol": "LMND",
       "name": "Lemonade Inc.",
-      "valuePct": 0.139,
-      "investedPct": 0.1635
+      "valuePct": 0.1362,
+      "investedPct": 0.1616
      },
      {
-      "instrumentId": 1127,
-      "symbol": "NFLX",
-      "name": "Netflix, Inc.",
-      "valuePct": 0.0724,
-      "investedPct": 0.0856
-     },
-     {
-      "instrumentId": 9255,
-      "symbol": "SOFI",
-      "name": "SoFi Technologies Inc",
-      "valuePct": 0.0657,
-      "investedPct": 0.0813
+      "instrumentId": 8015,
+      "symbol": "CNDX.L",
+      "name": "iShares NASDAQ 100 UCITS ETF usd",
+      "valuePct": 0.1123,
+      "investedPct": 0.1429
      },
      {
       "instrumentId": 8637,
       "symbol": "DUOL",
       "name": "Duolingo",
-      "valuePct": 0.0525,
-      "investedPct": 0.0509
-     },
-     {
-      "instrumentId": 1005,
-      "symbol": "AMZN",
-      "name": "Amazon.com Inc",
-      "valuePct": 0.0481,
-      "investedPct": 0.0569
+      "valuePct": 0.0534,
+      "investedPct": 0.0503
      }
     ]
    }
@@ -2367,12 +2355,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 2,
      "maxMonthlyRiskScore": 2,
-     "copiers": 1200,
+     "copiers": 1207,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.071,
      "virtualCopiers": 0,
      "dailyDD": 0.0,
      "weeklyDD": 0.0,
@@ -2393,8 +2381,8 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 7622,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 7.42,
-     "totalTradedInstruments": 26,
+     "topTradedInstrumentPct": 7.5,
+     "totalTradedInstruments": 25,
      "activeWeeks": 1,
      "firstActivity": "2026-12-01T00:00:00",
      "lastActivity": "2026-12-01T00:00:00",
@@ -2423,12 +2411,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 3,
      "maxMonthlyRiskScore": 2,
-     "copiers": 1200,
+     "copiers": 1205,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.0692,
      "virtualCopiers": 0,
      "dailyDD": -0.53,
      "weeklyDD": -2.09,
@@ -2479,12 +2467,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1200,
+     "copiers": 1207,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.071,
      "virtualCopiers": 0,
      "dailyDD": -1.06,
      "weeklyDD": -2.09,
@@ -2505,7 +2493,7 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 7622,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 7.42,
+     "topTradedInstrumentPct": 7.37,
      "totalTradedInstruments": 26,
      "activeWeeks": 27,
      "firstActivity": "2026-06-01T00:00:00",
@@ -2535,12 +2523,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1200,
+     "copiers": 1205,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.0692,
      "virtualCopiers": 0,
      "dailyDD": -2.01,
      "weeklyDD": -2.66,
@@ -2591,12 +2579,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1200,
+     "copiers": 1207,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.071,
      "virtualCopiers": 0,
      "dailyDD": -2.01,
      "weeklyDD": -2.66,
@@ -2617,7 +2605,7 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 7622,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 6.22,
+     "topTradedInstrumentPct": 6.73,
      "totalTradedInstruments": 28,
      "activeWeeks": 53,
      "firstActivity": "2025-12-01T00:00:00",
@@ -2647,12 +2635,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1200,
+     "copiers": 1207,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.071,
      "virtualCopiers": 0,
      "dailyDD": -3.24,
      "weeklyDD": -3.52,
@@ -2673,7 +2661,7 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 7622,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 5.71,
+     "topTradedInstrumentPct": 6.41,
      "totalTradedInstruments": 30,
      "activeWeeks": 101,
      "firstActivity": "2025-01-01T00:00:00",
@@ -2703,12 +2691,12 @@
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1200,
+     "copiers": 1205,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1113,
-     "copiersGain": 0.078200005,
+     "baseLineCopiers": 1127,
+     "copiersGain": 0.0692,
      "virtualCopiers": 0,
      "dailyDD": -3.37,
      "weeklyDD": -3.89,
@@ -2739,7 +2727,7 @@
     }
    },
    "copiers": {
-    "copiers": 1203,
+    "copiers": 1207,
     "aumTier": 6,
     "aumTierDesc": "$2M-$5M"
    },
@@ -2934,7 +2922,7 @@
     },
     {
      "month": "2026-11",
-     "gain": -0.0018
+     "gain": -0.0023
     }
    ],
    "yearly": [
@@ -2956,15 +2944,11 @@
     },
     {
      "year": "2026",
-     "gain": 0.091242
+     "gain": 0.090695
     }
    ],
-   "totalGain": 1.122949,
+   "totalGain": 1.121885,
    "equityCurve": [
-    {
-     "date": "2025-10-26",
-     "equity": 1.0
-    },
     {
      "date": "2025-10-27",
      "equity": 1.0066
