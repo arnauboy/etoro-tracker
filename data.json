@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:20:50+00:00",
+ "generatedAt": "2026-12-18T06:20:04+00:00",
  "source": "eToro Public API (datos públicos de perfil)",
  "users": [
   {
@@ -46,12 +46,12 @@
       "Finance",
       "Technology Services"
      ],
-     "gain": -0.0173,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": 0.0061000003,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 5,
      "maxMonthlyRiskScore": 4,
@@ -64,16 +64,16 @@
      "virtualCopiers": 0,
      "dailyDD": -3.99,
      "weeklyDD": -3.99,
-     "profitableWeeksPct": 0.0,
-     "profitableMonthsPct": 0.0,
+     "profitableWeeksPct": 33.33,
+     "profitableMonthsPct": 100.0,
      "peakToValley": -4.83,
      "peakToValleyStart": "2026-12-01T00:00:00",
      "peakToValleyEnd": "2026-12-01T00:00:00",
-     "trades": 65,
-     "winRatio": 56.92,
+     "trades": 67,
+     "winRatio": 62.69,
      "velocity": 0.0,
      "exposure": 100.0,
-     "avgPosSize": 3.25,
+     "avgPosSize": 3.24,
      "optimalCopyPosSize": 0.000296,
      "highLeveragePct": 0.0,
      "mediumLeveragePct": 0.0,
@@ -81,11 +81,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 3434,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 36.07,
-     "totalTradedInstruments": 11,
+     "topTradedInstrumentPct": 33.2,
+     "totalTradedInstruments": 14,
      "activeWeeks": 3,
      "firstActivity": "2026-12-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     },
@@ -108,12 +108,12 @@
       "Technology Services",
       "Finance"
      ],
-     "gain": -0.1443,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": -0.123900004,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 6,
      "maxMonthlyRiskScore": 5,
@@ -126,13 +126,13 @@
      "virtualCopiers": 0,
      "dailyDD": -8.52,
      "weeklyDD": -14.07,
-     "profitableWeeksPct": 41.67,
-     "profitableMonthsPct": 0.0,
+     "profitableWeeksPct": 50.0,
+     "profitableMonthsPct": 33.33,
      "peakToValley": -26.01,
      "peakToValleyStart": "2026-10-09T00:00:00",
      "peakToValleyEnd": "2026-10-09T00:00:00",
-     "trades": 119,
-     "winRatio": 42.86,
+     "trades": 121,
+     "winRatio": 46.28,
      "velocity": 0.0,
      "exposure": 100.0,
      "avgPosSize": 3.27,
@@ -143,11 +143,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 3434,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 21.06,
-     "totalTradedInstruments": 19,
+     "topTradedInstrumentPct": 20.05,
+     "totalTradedInstruments": 22,
      "activeWeeks": 12,
      "firstActivity": "2026-10-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     },
@@ -170,12 +170,12 @@
       "Technology Services",
       "Finance"
      ],
-     "gain": -0.2087,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": -0.1899,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 7,
      "maxMonthlyRiskScore": 7,
@@ -188,16 +188,16 @@
      "virtualCopiers": 0,
      "dailyDD": -8.81,
      "weeklyDD": -14.07,
-     "profitableWeeksPct": 41.38,
-     "profitableMonthsPct": 14.29,
+     "profitableWeeksPct": 44.83,
+     "profitableMonthsPct": 28.57,
      "peakToValley": -27.39,
      "peakToValleyStart": "2026-07-06T00:00:00",
      "peakToValleyEnd": "2026-07-06T00:00:00",
-     "trades": 151,
-     "winRatio": 45.03,
+     "trades": 153,
+     "winRatio": 47.71,
      "velocity": 0.0,
      "exposure": 100.0,
-     "avgPosSize": 3.27,
+     "avgPosSize": 3.26,
      "optimalCopyPosSize": 0.000296,
      "highLeveragePct": 0.0,
      "mediumLeveragePct": 0.0,
@@ -205,11 +205,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 3434,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 17.49,
-     "totalTradedInstruments": 23,
+     "topTradedInstrumentPct": 16.79,
+     "totalTradedInstruments": 25,
      "activeWeeks": 29,
      "firstActivity": "2026-06-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     },
@@ -232,12 +232,12 @@
       "Finance",
       "Technology Services"
      ],
-     "gain": -0.1943,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": -0.1751,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 7,
      "maxMonthlyRiskScore": 7,
@@ -250,13 +250,13 @@
      "virtualCopiers": 0,
      "dailyDD": -10.2,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 45.1,
-     "profitableMonthsPct": 41.67,
+     "profitableWeeksPct": 47.06,
+     "profitableMonthsPct": 50.0,
      "peakToValley": -34.6,
      "peakToValleyStart": "2026-01-12T00:00:00",
      "peakToValleyEnd": "2026-01-12T00:00:00",
-     "trades": 190,
-     "winRatio": 42.63,
+     "trades": 192,
+     "winRatio": 44.79,
      "velocity": 0.0,
      "exposure": 100.0,
      "avgPosSize": 3.14,
@@ -267,11 +267,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 1150,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 17.92,
-     "totalTradedInstruments": 29,
+     "topTradedInstrumentPct": 17.59,
+     "totalTradedInstruments": 30,
      "activeWeeks": 51,
      "firstActivity": "2026-01-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     },
@@ -294,12 +294,12 @@
       "Finance",
       "Technology Services"
      ],
-     "gain": -0.177,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": -0.1892,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 7,
      "maxMonthlyRiskScore": 7,
@@ -312,13 +312,13 @@
      "virtualCopiers": 0,
      "dailyDD": -10.2,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 45.45,
-     "profitableMonthsPct": 46.15,
+     "profitableWeeksPct": 47.27,
+     "profitableMonthsPct": 53.85,
      "peakToValley": -34.6,
      "peakToValleyStart": "2026-01-12T00:00:00",
      "peakToValleyEnd": "2026-01-12T00:00:00",
-     "trades": 190,
-     "winRatio": 42.63,
+     "trades": 192,
+     "winRatio": 44.79,
      "velocity": 0.0,
      "exposure": 100.0,
      "avgPosSize": 3.14,
@@ -329,11 +329,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 1150,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 18.21,
-     "totalTradedInstruments": 29,
+     "topTradedInstrumentPct": 17.59,
+     "totalTradedInstruments": 30,
      "activeWeeks": 53,
-     "firstActivity": "2025-12-16T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "firstActivity": "2025-12-17T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     },
@@ -356,12 +356,12 @@
       "Miscellaneous",
       "Technology Services"
      ],
-     "gain": 0.59430003,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": 0.6323,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 8,
      "maxMonthlyRiskScore": 8,
@@ -374,13 +374,13 @@
      "virtualCopiers": 0,
      "dailyDD": -12.15,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 50.49,
-     "profitableMonthsPct": 54.17,
+     "profitableWeeksPct": 51.46,
+     "profitableMonthsPct": 58.33,
      "peakToValley": -44.42,
      "peakToValleyStart": "2025-02-18T00:00:00",
      "peakToValleyEnd": "2025-02-18T00:00:00",
-     "trades": 233,
-     "winRatio": 46.35,
+     "trades": 235,
+     "winRatio": 48.09,
      "velocity": 0.0,
      "exposure": 100.0,
      "avgPosSize": 3.37,
@@ -391,11 +391,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 1150,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 16.63,
-     "totalTradedInstruments": 34,
+     "topTradedInstrumentPct": 16.13,
+     "totalTradedInstruments": 35,
      "activeWeeks": 103,
      "firstActivity": "2025-01-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     },
@@ -418,12 +418,12 @@
       "Miscellaneous",
       "Technology Services"
      ],
-     "gain": 0.5456,
-     "dailyGain": 0.0037,
-     "thisWeekGain": -0.006,
-     "fiveYearGain": 4.7982,
-     "tenYearGain": 4.7982,
-     "annualizedReturn": 0.63310003,
+     "gain": 0.5275,
+     "dailyGain": 0.0238,
+     "thisWeekGain": 0.0177,
+     "fiveYearGain": 4.9364,
+     "tenYearGain": 4.9364,
+     "annualizedReturn": 0.6439,
      "riskScore": 5,
      "maxDailyRiskScore": 8,
      "maxMonthlyRiskScore": 8,
@@ -436,13 +436,13 @@
      "virtualCopiers": 0,
      "dailyDD": -12.15,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 56.13,
-     "profitableMonthsPct": 61.11,
+     "profitableWeeksPct": 56.77,
+     "profitableMonthsPct": 63.89,
      "peakToValley": -44.42,
      "peakToValleyStart": "2025-02-18T00:00:00",
      "peakToValleyEnd": "2025-02-18T00:00:00",
-     "trades": 233,
-     "winRatio": 46.35,
+     "trades": 235,
+     "winRatio": 48.09,
      "velocity": 0.0,
      "exposure": 100.0,
      "avgPosSize": 3.37,
@@ -453,11 +453,11 @@
      "longPosPct": 100.0,
      "topTradedInstrumentId": 1150,
      "topTradedAssetClassId": 5,
-     "topTradedInstrumentPct": 16.63,
-     "totalTradedInstruments": 34,
+     "topTradedInstrumentPct": 16.13,
+     "totalTradedInstruments": 35,
      "activeWeeks": 105,
-     "firstActivity": "2024-12-16T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "firstActivity": "2024-12-17T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 184
     }
@@ -638,7 +638,7 @@
     },
     {
      "month": "2026-12",
-     "gain": 0.0061
+     "gain": 0.0378
     }
    ],
    "yearly": [
@@ -656,1610 +656,1610 @@
     },
     {
      "year": "2026",
-     "gain": -0.175186
+     "gain": -0.149198
     }
    ],
-   "totalGain": 4.93651,
+   "totalGain": 5.123557,
    "equityCurve": [
     {
-     "date": "2025-11-11",
-     "equity": 0.9765
-    },
-    {
      "date": "2025-11-12",
-     "equity": 0.94681
+     "equity": 0.9696
     },
     {
      "date": "2025-11-13",
-     "equity": 0.87732
+     "equity": 0.89843
     },
     {
      "date": "2025-11-14",
-     "equity": 0.88302
+     "equity": 0.90427
     },
     {
      "date": "2025-11-15",
-     "equity": 0.88302
+     "equity": 0.90427
     },
     {
      "date": "2025-11-16",
-     "equity": 0.88302
+     "equity": 0.90427
     },
     {
      "date": "2025-11-17",
-     "equity": 0.84823
+     "equity": 0.86864
     },
     {
      "date": "2025-11-18",
-     "equity": 0.84857
+     "equity": 0.86899
     },
     {
      "date": "2025-11-19",
-     "equity": 0.87521
+     "equity": 0.89628
     },
     {
      "date": "2025-11-20",
-     "equity": 0.80056
+     "equity": 0.81982
     },
     {
      "date": "2025-11-21",
-     "equity": 0.80784
+     "equity": 0.82728
     },
     {
      "date": "2025-11-22",
-     "equity": 0.80776
+     "equity": 0.8272
     },
     {
      "date": "2025-11-23",
-     "equity": 0.80833
+     "equity": 0.82778
     },
     {
      "date": "2025-11-24",
-     "equity": 0.8641
+     "equity": 0.8849
     },
     {
      "date": "2025-11-25",
-     "equity": 0.86445
+     "equity": 0.88525
     },
     {
      "date": "2025-11-26",
-     "equity": 0.89695
+     "equity": 0.91854
     },
     {
      "date": "2025-11-27",
-     "equity": 0.89722
+     "equity": 0.91881
     },
     {
      "date": "2025-11-28",
-     "equity": 0.90646
+     "equity": 0.92828
     },
     {
      "date": "2025-11-29",
-     "equity": 0.90646
+     "equity": 0.92828
     },
     {
      "date": "2025-11-30",
-     "equity": 0.90637
+     "equity": 0.92818
     },
     {
      "date": "2025-12-01",
-     "equity": 0.87474
+     "equity": 0.89579
     },
     {
      "date": "2025-12-02",
-     "equity": 0.87176
+     "equity": 0.89274
     },
     {
      "date": "2025-12-03",
-     "equity": 0.9021
+     "equity": 0.92381
     },
     {
      "date": "2025-12-04",
-     "equity": 0.94234
+     "equity": 0.96501
     },
     {
      "date": "2025-12-05",
-     "equity": 0.94639
+     "equity": 0.96916
     },
     {
      "date": "2025-12-06",
-     "equity": 0.94639
+     "equity": 0.96916
     },
     {
      "date": "2025-12-07",
-     "equity": 0.94677
+     "equity": 0.96955
     },
     {
      "date": "2025-12-08",
-     "equity": 0.95879
+     "equity": 0.98186
     },
     {
      "date": "2025-12-09",
-     "equity": 0.97586
+     "equity": 0.99934
     },
     {
      "date": "2025-12-10",
-     "equity": 0.97498
+     "equity": 0.99844
     },
     {
      "date": "2025-12-11",
-     "equity": 0.99477
+     "equity": 1.01871
     },
     {
      "date": "2025-12-12",
-     "equity": 0.96632
+     "equity": 0.98958
     },
     {
      "date": "2025-12-13",
-     "equity": 0.96632
+     "equity": 0.98958
     },
     {
      "date": "2025-12-14",
-     "equity": 0.96564
+     "equity": 0.98888
     },
     {
      "date": "2025-12-15",
-     "equity": 0.91978
+     "equity": 0.94191
     },
     {
      "date": "2025-12-16",
-     "equity": 0.95583
+     "equity": 0.97883
     },
     {
      "date": "2025-12-17",
-     "equity": 0.91999
+     "equity": 0.94213
     },
     {
      "date": "2025-12-18",
-     "equity": 0.96157
+     "equity": 0.98471
     },
     {
      "date": "2025-12-19",
-     "equity": 1.011
+     "equity": 1.03533
     },
     {
      "date": "2025-12-20",
-     "equity": 1.0111
+     "equity": 1.03543
     },
     {
      "date": "2025-12-21",
-     "equity": 1.0112
+     "equity": 1.03553
     },
     {
      "date": "2025-12-22",
-     "equity": 1.01878
+     "equity": 1.0433
     },
     {
      "date": "2025-12-23",
-     "equity": 1.02235
+     "equity": 1.04695
     },
     {
      "date": "2025-12-24",
-     "equity": 1.02276
+     "equity": 1.04737
     },
     {
      "date": "2025-12-25",
-     "equity": 1.02265
+     "equity": 1.04727
     },
     {
      "date": "2025-12-26",
-     "equity": 0.97643
+     "equity": 0.99993
     },
     {
      "date": "2025-12-27",
-     "equity": 0.97663
+     "equity": 1.00013
     },
     {
      "date": "2025-12-28",
-     "equity": 0.97663
+     "equity": 1.00013
     },
     {
      "date": "2025-12-29",
-     "equity": 0.95739
+     "equity": 0.98043
     },
     {
      "date": "2025-12-30",
-     "equity": 0.95049
+     "equity": 0.97337
     },
     {
      "date": "2025-12-31",
-     "equity": 0.93966
+     "equity": 0.96227
     },
     {
      "date": "2026-01-01",
-     "equity": 0.94003
+     "equity": 0.96266
     },
     {
      "date": "2026-01-02",
-     "equity": 0.97246
+     "equity": 0.99587
     },
     {
      "date": "2026-01-03",
-     "equity": 0.97266
+     "equity": 0.99607
     },
     {
      "date": "2026-01-04",
-     "equity": 0.97295
+     "equity": 0.99637
     },
     {
      "date": "2026-01-05",
-     "equity": 1.00282
+     "equity": 1.02695
     },
     {
      "date": "2026-01-06",
-     "equity": 1.04113
+     "equity": 1.06618
     },
     {
      "date": "2026-01-07",
-     "equity": 1.04092
+     "equity": 1.06597
     },
     {
      "date": "2026-01-08",
-     "equity": 1.02447
+     "equity": 1.04913
     },
     {
      "date": "2026-01-09",
-     "equity": 1.0216
+     "equity": 1.04619
     },
     {
      "date": "2026-01-10",
-     "equity": 1.0216
+     "equity": 1.04619
     },
     {
      "date": "2026-01-11",
-     "equity": 1.02181
+     "equity": 1.0464
     },
     {
      "date": "2026-01-12",
-     "equity": 1.05093
+     "equity": 1.07622
     },
     {
      "date": "2026-01-13",
-     "equity": 1.03927
+     "equity": 1.06428
     },
     {
      "date": "2026-01-14",
-     "equity": 1.03428
+     "equity": 1.05917
     },
     {
      "date": "2026-01-15",
-     "equity": 1.02331
+     "equity": 1.04794
     },
     {
      "date": "2026-01-16",
-     "equity": 1.02076
+     "equity": 1.04532
     },
     {
      "date": "2026-01-17",
-     "equity": 1.02065
+     "equity": 1.04522
     },
     {
      "date": "2026-01-18",
-     "equity": 1.02014
+     "equity": 1.04469
     },
     {
      "date": "2026-01-19",
-     "equity": 1.01984
+     "equity": 1.04438
     },
     {
      "date": "2026-01-20",
-     "equity": 0.98486
+     "equity": 1.00856
     },
     {
      "date": "2026-01-21",
-     "equity": 1.00416
+     "equity": 1.02833
     },
     {
      "date": "2026-01-22",
-     "equity": 1.04704
+     "equity": 1.07223
     },
     {
      "date": "2026-01-23",
-     "equity": 1.04358
+     "equity": 1.0687
     },
     {
      "date": "2026-01-24",
-     "equity": 1.04348
+     "equity": 1.06859
     },
     {
      "date": "2026-01-25",
-     "equity": 1.04264
+     "equity": 1.06773
     },
     {
      "date": "2026-01-26",
-     "equity": 1.01022
+     "equity": 1.03453
     },
     {
      "date": "2026-01-27",
-     "equity": 1.01062
+     "equity": 1.03494
     },
     {
      "date": "2026-01-28",
-     "equity": 1.01577
+     "equity": 1.04022
     },
     {
      "date": "2026-01-29",
-     "equity": 0.99901
+     "equity": 1.02306
     },
     {
      "date": "2026-01-30",
-     "equity": 0.94497
+     "equity": 0.96771
     },
     {
      "date": "2026-01-31",
-     "equity": 0.94308
+     "equity": 0.96577
     },
     {
      "date": "2026-02-01",
-     "equity": 0.94251
+     "equity": 0.96519
     },
     {
      "date": "2026-02-02",
-     "equity": 0.91339
+     "equity": 0.93537
     },
     {
      "date": "2026-02-03",
-     "equity": 0.91485
+     "equity": 0.93687
     },
     {
      "date": "2026-02-04",
-     "equity": 0.83773
+     "equity": 0.85789
     },
     {
      "date": "2026-02-05",
-     "equity": 0.75228
+     "equity": 0.77038
     },
     {
      "date": "2026-02-06",
-     "equity": 0.82442
+     "equity": 0.84426
     },
     {
      "date": "2026-02-07",
-     "equity": 0.82401
+     "equity": 0.84384
     },
     {
      "date": "2026-02-08",
-     "equity": 0.82434
+     "equity": 0.84418
     },
     {
      "date": "2026-02-09",
-     "equity": 0.82863
+     "equity": 0.84857
     },
     {
      "date": "2026-02-10",
-     "equity": 0.79681
+     "equity": 0.81598
     },
     {
      "date": "2026-02-11",
-     "equity": 0.76462
+     "equity": 0.78302
     },
     {
      "date": "2026-02-12",
-     "equity": 0.72019
+     "equity": 0.73752
     },
     {
      "date": "2026-02-13",
-     "equity": 0.74144
+     "equity": 0.75928
     },
     {
      "date": "2026-02-14",
-     "equity": 0.74173
+     "equity": 0.75959
     },
     {
      "date": "2026-02-15",
-     "equity": 0.74136
+     "equity": 0.75921
     },
     {
      "date": "2026-02-16",
-     "equity": 0.74136
+     "equity": 0.75921
     },
     {
      "date": "2026-02-17",
-     "equity": 0.74692
+     "equity": 0.7649
     },
     {
      "date": "2026-02-18",
-     "equity": 0.76522
+     "equity": 0.78364
     },
     {
      "date": "2026-02-19",
-     "equity": 0.75551
+     "equity": 0.77369
     },
     {
      "date": "2026-02-20",
-     "equity": 0.72823
+     "equity": 0.74576
     },
     {
      "date": "2026-02-21",
-     "equity": 0.72823
+     "equity": 0.74576
     },
     {
      "date": "2026-02-22",
-     "equity": 0.72809
+     "equity": 0.74561
     },
     {
      "date": "2026-02-23",
-     "equity": 0.68564
+     "equity": 0.70214
     },
     {
      "date": "2026-02-24",
-     "equity": 0.69284
+     "equity": 0.70951
     },
     {
      "date": "2026-02-25",
-     "equity": 0.70295
+     "equity": 0.71987
     },
     {
      "date": "2026-02-26",
-     "equity": 0.71026
+     "equity": 0.72736
     },
     {
      "date": "2026-02-27",
-     "equity": 0.69691
+     "equity": 0.71368
     },
     {
      "date": "2026-02-28",
-     "equity": 0.69726
+     "equity": 0.71404
     },
     {
      "date": "2026-03-01",
-     "equity": 0.69684
+     "equity": 0.71361
     },
     {
      "date": "2026-03-02",
-     "equity": 0.7259
+     "equity": 0.74337
     },
     {
      "date": "2026-03-03",
-     "equity": 0.7145
+     "equity": 0.7317
     },
     {
      "date": "2026-03-04",
-     "equity": 0.7448
+     "equity": 0.76272
     },
     {
      "date": "2026-03-05",
-     "equity": 0.73824
+     "equity": 0.75601
     },
     {
      "date": "2026-03-06",
-     "equity": 0.74024
+     "equity": 0.75805
     },
     {
      "date": "2026-03-07",
-     "equity": 0.73994
+     "equity": 0.75775
     },
     {
      "date": "2026-03-08",
-     "equity": 0.7395
+     "equity": 0.75729
     },
     {
      "date": "2026-03-09",
-     "equity": 0.76353
+     "equity": 0.78191
     },
     {
      "date": "2026-03-10",
-     "equity": 0.76002
+     "equity": 0.77831
     },
     {
      "date": "2026-03-11",
-     "equity": 0.7645
+     "equity": 0.7829
     },
     {
      "date": "2026-03-12",
-     "equity": 0.74883
+     "equity": 0.76685
     },
     {
      "date": "2026-03-13",
-     "equity": 0.75834
+     "equity": 0.77659
     },
     {
      "date": "2026-03-14",
-     "equity": 0.75842
+     "equity": 0.77667
     },
     {
      "date": "2026-03-15",
-     "equity": 0.75895
+     "equity": 0.77721
     },
     {
      "date": "2026-03-16",
-     "equity": 0.78043
+     "equity": 0.79921
     },
     {
      "date": "2026-03-17",
-     "equity": 0.8278
+     "equity": 0.84772
     },
     {
      "date": "2026-03-18",
-     "equity": 0.79651
+     "equity": 0.81567
     },
     {
      "date": "2026-03-19",
-     "equity": 0.80551
+     "equity": 0.82489
     },
     {
      "date": "2026-03-20",
-     "equity": 0.7778
+     "equity": 0.79652
     },
     {
      "date": "2026-03-21",
-     "equity": 0.77725
+     "equity": 0.79596
     },
     {
      "date": "2026-03-22",
-     "equity": 0.77686
+     "equity": 0.79556
     },
     {
      "date": "2026-03-23",
-     "equity": 0.80592
+     "equity": 0.82531
     },
     {
      "date": "2026-03-24",
-     "equity": 0.78609
+     "equity": 0.80501
     },
     {
      "date": "2026-03-25",
-     "equity": 0.80024
+     "equity": 0.8195
     },
     {
      "date": "2026-03-26",
-     "equity": 0.77384
+     "equity": 0.79246
     },
     {
      "date": "2026-03-27",
-     "equity": 0.72547
+     "equity": 0.74293
     },
     {
      "date": "2026-03-28",
-     "equity": 0.72547
+     "equity": 0.74293
     },
     {
      "date": "2026-03-29",
-     "equity": 0.72533
+     "equity": 0.74278
     },
     {
      "date": "2026-03-30",
-     "equity": 0.6945
+     "equity": 0.71121
     },
     {
      "date": "2026-03-31",
-     "equity": 0.7552
+     "equity": 0.77337
     },
     {
      "date": "2026-04-01",
-     "equity": 0.74825
+     "equity": 0.76626
     },
     {
      "date": "2026-04-02",
-     "equity": 0.75042
+     "equity": 0.76848
     },
     {
      "date": "2026-04-03",
-     "equity": 0.75042
+     "equity": 0.76848
     },
     {
      "date": "2026-04-04",
-     "equity": 0.7505
+     "equity": 0.76856
     },
     {
      "date": "2026-04-05",
-     "equity": 0.7511
+     "equity": 0.76917
     },
     {
      "date": "2026-04-06",
-     "equity": 0.75771
+     "equity": 0.77594
     },
     {
      "date": "2026-04-07",
-     "equity": 0.7593
+     "equity": 0.77757
     },
     {
      "date": "2026-04-08",
-     "equity": 0.7375
+     "equity": 0.75525
     },
     {
      "date": "2026-04-09",
-     "equity": 0.70918
+     "equity": 0.72625
     },
     {
      "date": "2026-04-10",
-     "equity": 0.7028
+     "equity": 0.71972
     },
     {
      "date": "2026-04-11",
-     "equity": 0.7028
+     "equity": 0.71972
     },
     {
      "date": "2026-04-12",
-     "equity": 0.70203
+     "equity": 0.71892
     },
     {
      "date": "2026-04-13",
-     "equity": 0.74247
+     "equity": 0.76033
     },
     {
      "date": "2026-04-14",
-     "equity": 0.77202
+     "equity": 0.79059
     },
     {
      "date": "2026-04-15",
-     "equity": 0.81602
+     "equity": 0.83566
     },
     {
      "date": "2026-04-16",
-     "equity": 0.84972
+     "equity": 0.87017
     },
     {
      "date": "2026-04-17",
-     "equity": 0.88082
+     "equity": 0.90202
     },
     {
      "date": "2026-04-18",
-     "equity": 0.88082
+     "equity": 0.90202
     },
     {
      "date": "2026-04-19",
-     "equity": 0.88082
+     "equity": 0.90202
     },
     {
      "date": "2026-04-20",
-     "equity": 0.89007
+     "equity": 0.91149
     },
     {
      "date": "2026-04-21",
-     "equity": 0.8728
+     "equity": 0.89381
     },
     {
      "date": "2026-04-22",
-     "equity": 0.87874
+     "equity": 0.89989
     },
     {
      "date": "2026-04-23",
-     "equity": 0.8522
+     "equity": 0.87271
     },
     {
      "date": "2026-04-24",
-     "equity": 0.84973
+     "equity": 0.87018
     },
     {
      "date": "2026-04-25",
-     "equity": 0.84973
+     "equity": 0.87018
     },
     {
      "date": "2026-04-26",
-     "equity": 0.84973
+     "equity": 0.87018
     },
     {
      "date": "2026-04-27",
-     "equity": 0.84998
+     "equity": 0.87044
     },
     {
      "date": "2026-04-28",
-     "equity": 0.82729
+     "equity": 0.8472
     },
     {
      "date": "2026-04-29",
-     "equity": 0.77898
+     "equity": 0.79772
     },
     {
      "date": "2026-04-30",
-     "equity": 0.80297
+     "equity": 0.82229
     },
     {
      "date": "2026-05-01",
-     "equity": 0.80417
+     "equity": 0.82353
     },
     {
      "date": "2026-05-02",
-     "equity": 0.80417
+     "equity": 0.82353
     },
     {
      "date": "2026-05-03",
-     "equity": 0.80417
+     "equity": 0.82353
     },
     {
      "date": "2026-05-04",
-     "equity": 0.79669
+     "equity": 0.81587
     },
     {
      "date": "2026-05-05",
-     "equity": 0.78841
+     "equity": 0.80738
     },
     {
      "date": "2026-05-06",
-     "equity": 0.79479
+     "equity": 0.81392
     },
     {
      "date": "2026-05-07",
-     "equity": 0.79003
+     "equity": 0.80904
     },
     {
      "date": "2026-05-08",
-     "equity": 0.85473
+     "equity": 0.8753
     },
     {
      "date": "2026-05-09",
-     "equity": 0.85473
+     "equity": 0.8753
     },
     {
      "date": "2026-05-10",
-     "equity": 0.85473
+     "equity": 0.8753
     },
     {
      "date": "2026-05-11",
-     "equity": 0.88123
+     "equity": 0.90243
     },
     {
      "date": "2026-05-12",
-     "equity": 0.86422
+     "equity": 0.88502
     },
     {
      "date": "2026-05-13",
-     "equity": 0.85488
+     "equity": 0.87546
     },
     {
      "date": "2026-05-14",
-     "equity": 0.89028
+     "equity": 0.9117
     },
     {
      "date": "2026-05-15",
-     "equity": 0.86544
+     "equity": 0.88626
     },
     {
      "date": "2026-05-16",
-     "equity": 0.86544
+     "equity": 0.88626
     },
     {
      "date": "2026-05-17",
-     "equity": 0.86544
+     "equity": 0.88626
     },
     {
      "date": "2026-05-18",
-     "equity": 0.87184
+     "equity": 0.89282
     },
     {
      "date": "2026-05-19",
-     "equity": 0.86042
-    },
-    {
-     "date": "2026-05-20",
-     "equity": 0.86154
-    },
-    {
-     "date": "2026-05-21",
-     "equity": 0.87283
-    },
-    {
-     "date": "2026-05-22",
-     "equity": 0.88417
-    },
-    {
-     "date": "2026-05-23",
-     "equity": 0.88417
-    },
-    {
-     "date": "2026-05-24",
-     "equity": 0.88417
-    },
-    {
-     "date": "2026-05-25",
-     "equity": 0.88417
-    },
-    {
-     "date": "2026-05-26",
-     "equity": 0.89805
-    },
-    {
-     "date": "2026-05-27",
-     "equity": 0.90748
-    },
-    {
-     "date": "2026-05-28",
-     "equity": 0.93153
-    },
-    {
-     "date": "2026-05-29",
-     "equity": 0.95659
-    },
-    {
-     "date": "2026-05-30",
-     "equity": 0.95659
-    },
-    {
-     "date": "2026-05-31",
-     "equity": 0.95659
-    },
-    {
-     "date": "2026-06-01",
-     "equity": 0.91947
-    },
-    {
-     "date": "2026-06-02",
-     "equity": 0.89253
-    },
-    {
-     "date": "2026-06-03",
-     "equity": 0.83568
-    },
-    {
-     "date": "2026-06-04",
-     "equity": 0.85615
-    },
-    {
-     "date": "2026-06-05",
-     "equity": 0.82216
-    },
-    {
-     "date": "2026-06-06",
-     "equity": 0.82216
-    },
-    {
-     "date": "2026-06-07",
-     "equity": 0.82216
-    },
-    {
-     "date": "2026-06-08",
-     "equity": 0.84362
-    },
-    {
-     "date": "2026-06-09",
-     "equity": 0.82768
-    },
-    {
-     "date": "2026-06-10",
-     "equity": 0.82122
-    },
-    {
-     "date": "2026-06-11",
-     "equity": 0.87419
-    },
-    {
-     "date": "2026-06-12",
-     "equity": 0.8338
-    },
-    {
-     "date": "2026-06-13",
-     "equity": 0.8338
-    },
-    {
-     "date": "2026-06-14",
-     "equity": 0.8338
-    },
-    {
-     "date": "2026-06-15",
-     "equity": 0.88075
-    },
-    {
-     "date": "2026-06-16",
-     "equity": 0.87485
-    },
-    {
-     "date": "2026-06-17",
-     "equity": 0.88228
-    },
-    {
-     "date": "2026-06-18",
-     "equity": 0.88987
-    },
-    {
-     "date": "2026-06-19",
-     "equity": 0.88987
-    },
-    {
-     "date": "2026-06-20",
-     "equity": 0.88987
-    },
-    {
-     "date": "2026-06-21",
-     "equity": 0.88987
-    },
-    {
-     "date": "2026-06-22",
-     "equity": 0.85018
-    },
-    {
-     "date": "2026-06-23",
-     "equity": 0.83853
-    },
-    {
-     "date": "2026-06-24",
-     "equity": 0.81623
-    },
-    {
-     "date": "2026-06-25",
-     "equity": 0.78456
-    },
-    {
-     "date": "2026-06-26",
-     "equity": 0.81626
-    },
-    {
-     "date": "2026-06-27",
-     "equity": 0.81626
-    },
-    {
-     "date": "2026-06-28",
-     "equity": 0.81626
-    },
-    {
-     "date": "2026-06-29",
-     "equity": 0.85576
-    },
-    {
-     "date": "2026-06-30",
-     "equity": 0.86569
-    },
-    {
-     "date": "2026-07-01",
-     "equity": 0.90941
-    },
-    {
-     "date": "2026-07-02",
-     "equity": 0.92668
-    },
-    {
-     "date": "2026-07-03",
-     "equity": 0.92668
-    },
-    {
-     "date": "2026-07-04",
-     "equity": 0.92668
-    },
-    {
-     "date": "2026-07-05",
-     "equity": 0.92668
-    },
-    {
-     "date": "2026-07-06",
-     "equity": 0.94726
-    },
-    {
-     "date": "2026-07-07",
-     "equity": 0.91931
-    },
-    {
-     "date": "2026-07-08",
-     "equity": 0.89863
-    },
-    {
-     "date": "2026-07-09",
-     "equity": 0.89135
-    },
-    {
-     "date": "2026-07-10",
-     "equity": 0.87539
-    },
-    {
-     "date": "2026-07-11",
-     "equity": 0.87539
-    },
-    {
-     "date": "2026-07-12",
-     "equity": 0.87539
-    },
-    {
-     "date": "2026-07-13",
-     "equity": 0.86927
-    },
-    {
-     "date": "2026-07-14",
-     "equity": 0.88891
-    },
-    {
-     "date": "2026-07-15",
-     "equity": 0.88482
-    },
-    {
-     "date": "2026-07-16",
-     "equity": 0.8381
-    },
-    {
-     "date": "2026-07-17",
-     "equity": 0.84347
-    },
-    {
-     "date": "2026-07-18",
-     "equity": 0.84347
-    },
-    {
-     "date": "2026-07-19",
-     "equity": 0.84347
-    },
-    {
-     "date": "2026-07-20",
-     "equity": 0.84313
-    },
-    {
-     "date": "2026-07-21",
-     "equity": 0.85536
-    },
-    {
-     "date": "2026-07-22",
-     "equity": 0.8131
-    },
-    {
-     "date": "2026-07-23",
-     "equity": 0.80245
-    },
-    {
-     "date": "2026-07-24",
-     "equity": 0.77075
-    },
-    {
-     "date": "2026-07-25",
-     "equity": 0.77075
-    },
-    {
-     "date": "2026-07-26",
-     "equity": 0.77075
-    },
-    {
-     "date": "2026-07-27",
-     "equity": 0.80667
-    },
-    {
-     "date": "2026-07-28",
-     "equity": 0.7915
-    },
-    {
-     "date": "2026-07-29",
-     "equity": 0.72177
-    },
-    {
-     "date": "2026-07-30",
-     "equity": 0.74833
-    },
-    {
-     "date": "2026-07-31",
-     "equity": 0.75088
-    },
-    {
-     "date": "2026-08-01",
-     "equity": 0.75088
-    },
-    {
-     "date": "2026-08-02",
-     "equity": 0.75088
-    },
-    {
-     "date": "2026-08-03",
-     "equity": 0.82552
-    },
-    {
-     "date": "2026-08-04",
-     "equity": 0.86729
-    },
-    {
-     "date": "2026-08-05",
-     "equity": 0.84031
-    },
-    {
-     "date": "2026-08-06",
-     "equity": 0.83611
-    },
-    {
-     "date": "2026-08-07",
-     "equity": 0.88896
-    },
-    {
-     "date": "2026-08-08",
-     "equity": 0.88896
-    },
-    {
-     "date": "2026-08-09",
-     "equity": 0.88896
-    },
-    {
-     "date": "2026-08-10",
      "equity": 0.88113
     },
     {
+     "date": "2026-05-20",
+     "equity": 0.88227
+    },
+    {
+     "date": "2026-05-21",
+     "equity": 0.89383
+    },
+    {
+     "date": "2026-05-22",
+     "equity": 0.90545
+    },
+    {
+     "date": "2026-05-23",
+     "equity": 0.90545
+    },
+    {
+     "date": "2026-05-24",
+     "equity": 0.90545
+    },
+    {
+     "date": "2026-05-25",
+     "equity": 0.90545
+    },
+    {
+     "date": "2026-05-26",
+     "equity": 0.91967
+    },
+    {
+     "date": "2026-05-27",
+     "equity": 0.92932
+    },
+    {
+     "date": "2026-05-28",
+     "equity": 0.95395
+    },
+    {
+     "date": "2026-05-29",
+     "equity": 0.97961
+    },
+    {
+     "date": "2026-05-30",
+     "equity": 0.97961
+    },
+    {
+     "date": "2026-05-31",
+     "equity": 0.97961
+    },
+    {
+     "date": "2026-06-01",
+     "equity": 0.9416
+    },
+    {
+     "date": "2026-06-02",
+     "equity": 0.91401
+    },
+    {
+     "date": "2026-06-03",
+     "equity": 0.85579
+    },
+    {
+     "date": "2026-06-04",
+     "equity": 0.87676
+    },
+    {
+     "date": "2026-06-05",
+     "equity": 0.84195
+    },
+    {
+     "date": "2026-06-06",
+     "equity": 0.84195
+    },
+    {
+     "date": "2026-06-07",
+     "equity": 0.84195
+    },
+    {
+     "date": "2026-06-08",
+     "equity": 0.86392
+    },
+    {
+     "date": "2026-06-09",
+     "equity": 0.8476
+    },
+    {
+     "date": "2026-06-10",
+     "equity": 0.84099
+    },
+    {
+     "date": "2026-06-11",
+     "equity": 0.89523
+    },
+    {
+     "date": "2026-06-12",
+     "equity": 0.85387
+    },
+    {
+     "date": "2026-06-13",
+     "equity": 0.85387
+    },
+    {
+     "date": "2026-06-14",
+     "equity": 0.85387
+    },
+    {
+     "date": "2026-06-15",
+     "equity": 0.90194
+    },
+    {
+     "date": "2026-06-16",
+     "equity": 0.8959
+    },
+    {
+     "date": "2026-06-17",
+     "equity": 0.90351
+    },
+    {
+     "date": "2026-06-18",
+     "equity": 0.91128
+    },
+    {
+     "date": "2026-06-19",
+     "equity": 0.91128
+    },
+    {
+     "date": "2026-06-20",
+     "equity": 0.91128
+    },
+    {
+     "date": "2026-06-21",
+     "equity": 0.91128
+    },
+    {
+     "date": "2026-06-22",
+     "equity": 0.87064
+    },
+    {
+     "date": "2026-06-23",
+     "equity": 0.85871
+    },
+    {
+     "date": "2026-06-24",
+     "equity": 0.83587
+    },
+    {
+     "date": "2026-06-25",
+     "equity": 0.80344
+    },
+    {
+     "date": "2026-06-26",
+     "equity": 0.8359
+    },
+    {
+     "date": "2026-06-27",
+     "equity": 0.8359
+    },
+    {
+     "date": "2026-06-28",
+     "equity": 0.8359
+    },
+    {
+     "date": "2026-06-29",
+     "equity": 0.87636
+    },
+    {
+     "date": "2026-06-30",
+     "equity": 0.88652
+    },
+    {
+     "date": "2026-07-01",
+     "equity": 0.93129
+    },
+    {
+     "date": "2026-07-02",
+     "equity": 0.94899
+    },
+    {
+     "date": "2026-07-03",
+     "equity": 0.94899
+    },
+    {
+     "date": "2026-07-04",
+     "equity": 0.94899
+    },
+    {
+     "date": "2026-07-05",
+     "equity": 0.94899
+    },
+    {
+     "date": "2026-07-06",
+     "equity": 0.97005
+    },
+    {
+     "date": "2026-07-07",
+     "equity": 0.94144
+    },
+    {
+     "date": "2026-07-08",
+     "equity": 0.92025
+    },
+    {
+     "date": "2026-07-09",
+     "equity": 0.9128
+    },
+    {
+     "date": "2026-07-10",
+     "equity": 0.89646
+    },
+    {
+     "date": "2026-07-11",
+     "equity": 0.89646
+    },
+    {
+     "date": "2026-07-12",
+     "equity": 0.89646
+    },
+    {
+     "date": "2026-07-13",
+     "equity": 0.89019
+    },
+    {
+     "date": "2026-07-14",
+     "equity": 0.9103
+    },
+    {
+     "date": "2026-07-15",
+     "equity": 0.90612
+    },
+    {
+     "date": "2026-07-16",
+     "equity": 0.85827
+    },
+    {
+     "date": "2026-07-17",
+     "equity": 0.86377
+    },
+    {
+     "date": "2026-07-18",
+     "equity": 0.86377
+    },
+    {
+     "date": "2026-07-19",
+     "equity": 0.86377
+    },
+    {
+     "date": "2026-07-20",
+     "equity": 0.86342
+    },
+    {
+     "date": "2026-07-21",
+     "equity": 0.87594
+    },
+    {
+     "date": "2026-07-22",
+     "equity": 0.83267
+    },
+    {
+     "date": "2026-07-23",
+     "equity": 0.82176
+    },
+    {
+     "date": "2026-07-24",
+     "equity": 0.7893
+    },
+    {
+     "date": "2026-07-25",
+     "equity": 0.7893
+    },
+    {
+     "date": "2026-07-26",
+     "equity": 0.7893
+    },
+    {
+     "date": "2026-07-27",
+     "equity": 0.82608
+    },
+    {
+     "date": "2026-07-28",
+     "equity": 0.81055
+    },
+    {
+     "date": "2026-07-29",
+     "equity": 0.73914
+    },
+    {
+     "date": "2026-07-30",
+     "equity": 0.76634
+    },
+    {
+     "date": "2026-07-31",
+     "equity": 0.76895
+    },
+    {
+     "date": "2026-08-01",
+     "equity": 0.76895
+    },
+    {
+     "date": "2026-08-02",
+     "equity": 0.76895
+    },
+    {
+     "date": "2026-08-03",
+     "equity": 0.84538
+    },
+    {
+     "date": "2026-08-04",
+     "equity": 0.88816
+    },
+    {
+     "date": "2026-08-05",
+     "equity": 0.86054
+    },
+    {
+     "date": "2026-08-06",
+     "equity": 0.85623
+    },
+    {
+     "date": "2026-08-07",
+     "equity": 0.91035
+    },
+    {
+     "date": "2026-08-08",
+     "equity": 0.91035
+    },
+    {
+     "date": "2026-08-09",
+     "equity": 0.91035
+    },
+    {
+     "date": "2026-08-10",
+     "equity": 0.90234
+    },
+    {
      "date": "2026-08-11",
-     "equity": 0.88483
+     "equity": 0.90613
     },
     {
      "date": "2026-08-12",
-     "equity": 0.8751
+     "equity": 0.89616
     },
     {
      "date": "2026-08-13",
-     "equity": 0.89838
+     "equity": 0.92
     },
     {
      "date": "2026-08-14",
-     "equity": 0.87709
+     "equity": 0.89819
     },
     {
      "date": "2026-08-15",
-     "equity": 0.87709
+     "equity": 0.89819
     },
     {
      "date": "2026-08-16",
-     "equity": 0.87709
+     "equity": 0.89819
     },
     {
      "date": "2026-08-17",
-     "equity": 0.86682
+     "equity": 0.88769
     },
     {
      "date": "2026-08-18",
-     "equity": 0.85746
+     "equity": 0.8781
     },
     {
      "date": "2026-08-19",
-     "equity": 0.89262
+     "equity": 0.9141
     },
     {
      "date": "2026-08-20",
-     "equity": 0.88432
+     "equity": 0.9056
     },
     {
      "date": "2026-08-21",
-     "equity": 0.92234
+     "equity": 0.94454
     },
     {
      "date": "2026-08-22",
-     "equity": 0.92234
+     "equity": 0.94454
     },
     {
      "date": "2026-08-23",
-     "equity": 0.92234
+     "equity": 0.94454
     },
     {
      "date": "2026-08-24",
-     "equity": 0.8967
+     "equity": 0.91828
     },
     {
      "date": "2026-08-25",
-     "equity": 0.89984
+     "equity": 0.9215
     },
     {
      "date": "2026-08-26",
-     "equity": 0.89489
+     "equity": 0.91643
     },
     {
      "date": "2026-08-27",
-     "equity": 0.91395
+     "equity": 0.93595
     },
     {
      "date": "2026-08-28",
-     "equity": 0.89613
+     "equity": 0.9177
     },
     {
      "date": "2026-08-29",
-     "equity": 0.89613
+     "equity": 0.9177
     },
     {
      "date": "2026-08-30",
-     "equity": 0.89613
+     "equity": 0.9177
     },
     {
      "date": "2026-08-31",
-     "equity": 0.90124
+     "equity": 0.92293
     },
     {
      "date": "2026-09-01",
-     "equity": 0.8824
+     "equity": 0.90364
     },
     {
      "date": "2026-09-02",
-     "equity": 0.88117
+     "equity": 0.90237
     },
     {
      "date": "2026-09-03",
-     "equity": 0.91615
+     "equity": 0.9382
     },
     {
      "date": "2026-09-04",
-     "equity": 0.89361
+     "equity": 0.91512
     },
     {
      "date": "2026-09-05",
-     "equity": 0.89361
+     "equity": 0.91512
     },
     {
      "date": "2026-09-06",
-     "equity": 0.89361
+     "equity": 0.91512
     },
     {
      "date": "2026-09-07",
-     "equity": 0.89361
+     "equity": 0.91512
     },
     {
      "date": "2026-09-08",
-     "equity": 0.87377
+     "equity": 0.8948
     },
     {
      "date": "2026-09-09",
-     "equity": 0.85228
+     "equity": 0.87279
     },
     {
      "date": "2026-09-10",
-     "equity": 0.84614
+     "equity": 0.86651
     },
     {
      "date": "2026-09-11",
-     "equity": 0.84944
+     "equity": 0.86989
     },
     {
      "date": "2026-09-12",
-     "equity": 0.84944
+     "equity": 0.86989
     },
     {
      "date": "2026-09-13",
-     "equity": 0.84944
+     "equity": 0.86989
     },
     {
      "date": "2026-09-14",
-     "equity": 0.87153
+     "equity": 0.8925
     },
     {
      "date": "2026-09-15",
-     "equity": 0.86255
+     "equity": 0.88331
     },
     {
      "date": "2026-09-16",
-     "equity": 0.8585
+     "equity": 0.87916
     },
     {
      "date": "2026-09-17",
-     "equity": 0.86485
+     "equity": 0.88566
     },
     {
      "date": "2026-09-18",
-     "equity": 0.86502
+     "equity": 0.88584
     },
     {
      "date": "2026-09-19",
-     "equity": 0.86502
+     "equity": 0.88584
     },
     {
      "date": "2026-09-20",
-     "equity": 0.86502
+     "equity": 0.88584
     },
     {
      "date": "2026-09-21",
-     "equity": 0.89729
+     "equity": 0.91888
     },
     {
      "date": "2026-09-22",
-     "equity": 0.90492
+     "equity": 0.92669
     },
     {
      "date": "2026-09-23",
-     "equity": 0.88799
+     "equity": 0.90936
     },
     {
      "date": "2026-09-24",
-     "equity": 0.90051
+     "equity": 0.92219
     },
     {
      "date": "2026-09-25",
-     "equity": 0.89331
+     "equity": 0.91481
     },
     {
      "date": "2026-09-26",
-     "equity": 0.89331
+     "equity": 0.91481
     },
     {
      "date": "2026-09-27",
-     "equity": 0.89331
+     "equity": 0.91481
     },
     {
      "date": "2026-09-28",
-     "equity": 0.87205
+     "equity": 0.89304
     },
     {
      "date": "2026-09-29",
-     "equity": 0.87737
+     "equity": 0.89848
     },
     {
      "date": "2026-09-30",
-     "equity": 0.88386
+     "equity": 0.90513
     },
     {
      "date": "2026-10-01",
-     "equity": 0.8927
+     "equity": 0.91418
     },
     {
      "date": "2026-10-02",
-     "equity": 0.88877
+     "equity": 0.91016
     },
     {
      "date": "2026-10-03",
-     "equity": 0.88877
+     "equity": 0.91016
     },
     {
      "date": "2026-10-04",
-     "equity": 0.88877
+     "equity": 0.91016
     },
     {
      "date": "2026-10-05",
-     "equity": 0.89642
+     "equity": 0.91799
     },
     {
      "date": "2026-10-06",
-     "equity": 0.89713
+     "equity": 0.91872
     },
     {
      "date": "2026-10-07",
-     "equity": 0.90171
+     "equity": 0.92341
     },
     {
      "date": "2026-10-08",
-     "equity": 0.89981
+     "equity": 0.92147
     },
     {
      "date": "2026-10-09",
-     "equity": 0.92942
+     "equity": 0.95179
     },
     {
      "date": "2026-10-10",
-     "equity": 0.92942
+     "equity": 0.95179
     },
     {
      "date": "2026-10-11",
-     "equity": 0.92942
+     "equity": 0.95179
     },
     {
      "date": "2026-10-12",
-     "equity": 0.91864
+     "equity": 0.94074
     },
     {
      "date": "2026-10-13",
-     "equity": 0.90899
+     "equity": 0.93087
     },
     {
      "date": "2026-10-14",
-     "equity": 0.86772
+     "equity": 0.88861
     },
     {
      "date": "2026-10-15",
-     "equity": 0.89844
+     "equity": 0.92006
     },
     {
      "date": "2026-10-16",
-     "equity": 0.86116
+     "equity": 0.88188
     },
     {
      "date": "2026-10-17",
-     "equity": 0.86116
+     "equity": 0.88188
     },
     {
      "date": "2026-10-18",
-     "equity": 0.86116
+     "equity": 0.88188
     },
     {
      "date": "2026-10-19",
-     "equity": 0.86718
+     "equity": 0.88805
     },
     {
      "date": "2026-10-20",
-     "equity": 0.88158
+     "equity": 0.90279
     },
     {
      "date": "2026-10-21",
-     "equity": 0.88951
+     "equity": 0.91092
     },
     {
      "date": "2026-10-22",
-     "equity": 0.88008
+     "equity": 0.90126
     },
     {
      "date": "2026-10-23",
-     "equity": 0.87296
+     "equity": 0.89396
     },
     {
      "date": "2026-10-24",
-     "equity": 0.87296
+     "equity": 0.89396
     },
     {
      "date": "2026-10-25",
-     "equity": 0.87296
+     "equity": 0.89396
     },
     {
      "date": "2026-10-26",
-     "equity": 0.87296
+     "equity": 0.89396
     },
     {
      "date": "2026-10-27",
-     "equity": 0.87575
+     "equity": 0.89682
     },
     {
      "date": "2026-10-28",
-     "equity": 0.87198
+     "equity": 0.89297
     },
     {
      "date": "2026-10-29",
-     "equity": 0.86727
+     "equity": 0.88815
     },
     {
      "date": "2026-10-30",
-     "equity": 0.83085
+     "equity": 0.85084
     },
     {
      "date": "2026-10-31",
-     "equity": 0.83085
+     "equity": 0.85084
     },
     {
      "date": "2026-11-01",
-     "equity": 0.83085
+     "equity": 0.85084
     },
     {
      "date": "2026-11-02",
-     "equity": 0.79953
+     "equity": 0.81877
     },
     {
      "date": "2026-11-03",
-     "equity": 0.8076
+     "equity": 0.82704
     },
     {
      "date": "2026-11-04",
-     "equity": 0.83336
+     "equity": 0.85342
     },
     {
      "date": "2026-11-05",
-     "equity": 0.76236
+     "equity": 0.78071
     },
     {
      "date": "2026-11-06",
-     "equity": 0.77326
+     "equity": 0.79187
     },
     {
      "date": "2026-11-07",
-     "equity": 0.77326
+     "equity": 0.79187
     },
     {
      "date": "2026-11-08",
-     "equity": 0.77326
+     "equity": 0.79187
     },
     {
      "date": "2026-11-09",
-     "equity": 0.78254
+     "equity": 0.80137
     },
     {
      "date": "2026-11-10",
-     "equity": 0.77433
+     "equity": 0.79296
     },
     {
      "date": "2026-11-11",
-     "equity": 0.78819
+     "equity": 0.80715
     },
     {
      "date": "2026-11-12",
-     "equity": 0.80095
+     "equity": 0.82023
     },
     {
      "date": "2026-11-13",
-     "equity": 0.80047
+     "equity": 0.81974
     },
     {
      "date": "2026-11-14",
-     "equity": 0.80047
+     "equity": 0.81974
     },
     {
      "date": "2026-11-15",
-     "equity": 0.80047
+     "equity": 0.81974
     },
     {
      "date": "2026-11-16",
-     "equity": 0.7839
+     "equity": 0.80277
     },
     {
      "date": "2026-11-17",
-     "equity": 0.7596
+     "equity": 0.77788
     },
     {
      "date": "2026-11-18",
-     "equity": 0.74608
+     "equity": 0.76404
     },
     {
      "date": "2026-11-19",
-     "equity": 0.72646
+     "equity": 0.74394
     },
     {
      "date": "2026-11-20",
-     "equity": 0.68781
+     "equity": 0.70437
     },
     {
      "date": "2026-11-21",
-     "equity": 0.68781
+     "equity": 0.70437
     },
     {
      "date": "2026-11-22",
-     "equity": 0.68781
+     "equity": 0.70437
     },
     {
      "date": "2026-11-23",
-     "equity": 0.72784
+     "equity": 0.74536
     },
     {
      "date": "2026-11-24",
-     "equity": 0.7234
+     "equity": 0.74081
     },
     {
      "date": "2026-11-25",
-     "equity": 0.73389
+     "equity": 0.75155
     },
     {
      "date": "2026-11-26",
-     "equity": 0.74189
+     "equity": 0.75975
     },
     {
      "date": "2026-11-27",
-     "equity": 0.76066
+     "equity": 0.77897
     },
     {
      "date": "2026-11-28",
-     "equity": 0.76066
+     "equity": 0.77897
     },
     {
      "date": "2026-11-29",
-     "equity": 0.76066
+     "equity": 0.77897
     },
     {
      "date": "2026-11-30",
-     "equity": 0.76583
+     "equity": 0.78426
     },
     {
      "date": "2026-12-01",
-     "equity": 0.78789
+     "equity": 0.80685
     },
     {
      "date": "2026-12-02",
-     "equity": 0.7845
+     "equity": 0.80338
     },
     {
      "date": "2026-12-03",
-     "equity": 0.78552
+     "equity": 0.80443
     },
     {
      "date": "2026-12-04",
-     "equity": 0.77405
+     "equity": 0.79268
     },
     {
      "date": "2026-12-05",
-     "equity": 0.77405
+     "equity": 0.79268
     },
     {
      "date": "2026-12-06",
-     "equity": 0.77405
+     "equity": 0.79268
     },
     {
      "date": "2026-12-07",
-     "equity": 0.76314
+     "equity": 0.7815
     },
     {
      "date": "2026-12-08",
-     "equity": 0.76978
+     "equity": 0.7883
     },
     {
      "date": "2026-12-09",
-     "equity": 0.78394
+     "equity": 0.80281
     },
     {
      "date": "2026-12-10",
-     "equity": 0.75266
+     "equity": 0.77078
     },
     {
      "date": "2026-12-11",
-     "equity": 0.75718
+     "equity": 0.7754
     },
     {
      "date": "2026-12-12",
-     "equity": 0.75718
+     "equity": 0.7754
     },
     {
      "date": "2026-12-13",
-     "equity": 0.75718
+     "equity": 0.7754
     },
     {
      "date": "2026-12-14",
-     "equity": 0.74991
+     "equity": 0.76796
     },
     {
      "date": "2026-12-15",
-     "equity": 0.75269
+     "equity": 0.7708
+    },
+    {
+     "date": "2026-12-16",
+     "equity": 0.78914
     }
    ],
    "maxDrawdown400d": {
@@ -2268,58 +2268,51 @@
     "to": "2026-02-23"
    },
    "allocation": {
-    "date": "2026-12-17",
-    "cashPct": 0.2766,
-    "cashOfTotalEquityPct": 0.2151,
+    "date": "2026-12-18",
+    "cashPct": 0.3147,
+    "cashOfTotalEquityPct": 0.2381,
     "assets": [
      {
       "instrumentId": 7991,
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "valuePct": 0.3529,
-      "investedPct": 0.1886
+      "valuePct": 0.3615,
+      "investedPct": 0.188
      },
      {
       "instrumentId": 1150,
       "symbol": "LMND",
       "name": "Lemonade Inc.",
-      "valuePct": 0.1321,
-      "investedPct": 0.1664
+      "valuePct": 0.1305,
+      "investedPct": 0.1659
      },
      {
       "instrumentId": 8015,
       "symbol": "CNDX.L",
       "name": "iShares NASDAQ 100 UCITS ETF usd",
-      "valuePct": 0.1156,
-      "investedPct": 0.1568
+      "valuePct": 0.118,
+      "investedPct": 0.1563
      },
      {
       "instrumentId": 8637,
       "symbol": "DUOL",
       "name": "Duolingo",
-      "valuePct": 0.0578,
-      "investedPct": 0.0518
-     },
-     {
-      "instrumentId": 1186,
-      "symbol": "UBER",
-      "name": "Uber Technologies Inc.",
-      "valuePct": 0.0452,
-      "investedPct": 0.0581
-     },
-     {
-      "instrumentId": 1003,
-      "symbol": "META",
-      "name": "Meta Platforms Inc",
-      "valuePct": 0.0409,
+      "valuePct": 0.0574,
       "investedPct": 0.0516
+     },
+     {
+      "instrumentId": 9255,
+      "symbol": "SOFI",
+      "name": "SoFi Technologies Inc",
+      "valuePct": 0.0544,
+      "investedPct": 0.0736
      },
      {
       "instrumentId": 9518,
       "symbol": "HIMS",
       "name": "Hims & Hers Health Inc",
-      "valuePct": 0.0342,
-      "investedPct": 0.0421
+      "valuePct": 0.0339,
+      "investedPct": 0.0419
      },
      {
       "instrumentId": 9085,
@@ -2332,7 +2325,7 @@
       "instrumentId": 15736,
       "symbol": "BSP",
       "name": "Bending Spoons S.p.A",
-      "valuePct": 0.003,
+      "valuePct": 0.0029,
       "investedPct": 0.0039
      }
     ]
@@ -2380,27 +2373,27 @@
       "Technology Services",
       "Finance"
      ],
-     "gain": -0.010199999,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": -0.012,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 3,
      "maxMonthlyRiskScore": 2,
-     "copiers": 1284,
+     "copiers": 1285,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.0117999995,
      "virtualCopiers": 0,
      "dailyDD": -0.64,
      "weeklyDD": -0.64,
      "profitableWeeksPct": 0.0,
      "profitableMonthsPct": 0.0,
-     "peakToValley": -1.16,
+     "peakToValley": -1.34,
      "peakToValleyStart": "2026-12-02T00:00:00",
      "peakToValleyEnd": "2026-12-02T00:00:00",
      "trades": 180,
@@ -2419,7 +2412,7 @@
      "totalTradedInstruments": 26,
      "activeWeeks": 3,
      "firstActivity": "2026-12-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     },
@@ -2436,27 +2429,27 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": -0.012999999,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": -0.0148,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 3,
      "maxMonthlyRiskScore": 2,
-     "copiers": 1284,
+     "copiers": 1285,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.0117999995,
      "virtualCopiers": 0,
      "dailyDD": -0.64,
      "weeklyDD": -2.09,
      "profitableWeeksPct": 41.67,
      "profitableMonthsPct": 33.33,
-     "peakToValley": -2.26,
+     "peakToValley": -2.44,
      "peakToValleyStart": "2026-11-09T00:00:00",
      "peakToValleyEnd": "2026-11-09T00:00:00",
      "trades": 185,
@@ -2475,7 +2468,7 @@
      "totalTradedInstruments": 27,
      "activeWeeks": 12,
      "firstActivity": "2026-10-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     },
@@ -2492,21 +2485,21 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.0037,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": 0.0019,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1284,
+     "copiers": 1285,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.0117999995,
      "virtualCopiers": 0,
      "dailyDD": -1.06,
      "weeklyDD": -2.09,
@@ -2531,7 +2524,7 @@
      "totalTradedInstruments": 27,
      "activeWeeks": 29,
      "firstActivity": "2026-06-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     },
@@ -2548,21 +2541,21 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.0796,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": 0.0777,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1284,
+     "copiers": 1285,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.0117999995,
      "virtualCopiers": 0,
      "dailyDD": -2.01,
      "weeklyDD": -2.66,
@@ -2587,7 +2580,7 @@
      "totalTradedInstruments": 28,
      "activeWeeks": 51,
      "firstActivity": "2026-01-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     },
@@ -2604,12 +2597,12 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.0874,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": 0.0915,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
@@ -2617,8 +2610,8 @@
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.011,
      "virtualCopiers": 0,
      "dailyDD": -2.01,
      "weeklyDD": -2.66,
@@ -2642,8 +2635,8 @@
      "topTradedInstrumentPct": 5.84,
      "totalTradedInstruments": 28,
      "activeWeeks": 53,
-     "firstActivity": "2025-12-16T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "firstActivity": "2025-12-17T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     },
@@ -2660,21 +2653,21 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.4684,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": 0.46580002,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1284,
+     "copiers": 1285,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.0117999995,
      "virtualCopiers": 0,
      "dailyDD": -3.24,
      "weeklyDD": -3.52,
@@ -2699,7 +2692,7 @@
      "totalTradedInstruments": 30,
      "activeWeeks": 103,
      "firstActivity": "2025-01-01T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     },
@@ -2716,12 +2709,12 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.4715,
-     "dailyGain": -0.0031,
-     "thisWeekGain": -0.0046,
-     "fiveYearGain": 1.0999,
-     "tenYearGain": 1.0999,
-     "annualizedReturn": 0.1992,
+     "gain": 0.4628,
+     "dailyGain": -0.0018000001,
+     "thisWeekGain": -0.0063,
+     "fiveYearGain": 1.0962,
+     "tenYearGain": 1.0962,
+     "annualizedReturn": 0.19870001,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
@@ -2729,8 +2722,8 @@
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1267,
-     "copiersGain": 0.0134000005,
+     "baseLineCopiers": 1270,
+     "copiersGain": 0.011,
      "virtualCopiers": 0,
      "dailyDD": -3.37,
      "weeklyDD": -3.89,
@@ -2754,8 +2747,8 @@
      "topTradedInstrumentPct": 5.33,
      "totalTradedInstruments": 30,
      "activeWeeks": 105,
-     "firstActivity": "2024-12-16T00:00:00",
-     "lastActivity": "2026-12-16T00:00:00",
+     "firstActivity": "2024-12-17T00:00:00",
+     "lastActivity": "2026-12-17T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 212
     }
@@ -2960,7 +2953,7 @@
     },
     {
      "month": "2026-12",
-     "gain": -0.0102
+     "gain": -0.012
     }
    ],
    "yearly": [
@@ -2982,1616 +2975,1616 @@
     },
     {
      "year": "2026",
-     "gain": 0.07957
+     "gain": 0.077607
     }
    ],
-   "totalGain": 1.100242,
+   "totalGain": 1.096423,
    "equityCurve": [
     {
-     "date": "2025-11-11",
-     "equity": 1.0104
-    },
-    {
      "date": "2025-11-12",
-     "equity": 1.01677
+     "equity": 1.0063
     },
     {
      "date": "2025-11-13",
-     "equity": 1.01534
+     "equity": 1.00489
     },
     {
      "date": "2025-11-14",
-     "equity": 1.00722
+     "equity": 0.99685
     },
     {
      "date": "2025-11-15",
-     "equity": 1.00722
+     "equity": 0.99685
     },
     {
      "date": "2025-11-16",
-     "equity": 1.00692
+     "equity": 0.99655
     },
     {
      "date": "2025-11-17",
-     "equity": 1.00249
+     "equity": 0.99217
     },
     {
      "date": "2025-11-18",
-     "equity": 0.99076
+     "equity": 0.98056
     },
     {
      "date": "2025-11-19",
-     "equity": 0.98947
+     "equity": 0.97929
     },
     {
      "date": "2025-11-20",
-     "equity": 0.99204
+     "equity": 0.98183
     },
     {
      "date": "2025-11-21",
-     "equity": 0.98837
+     "equity": 0.9782
     },
     {
      "date": "2025-11-22",
-     "equity": 0.98837
+     "equity": 0.9782
     },
     {
      "date": "2025-11-23",
-     "equity": 0.98798
+     "equity": 0.97781
     },
     {
      "date": "2025-11-24",
-     "equity": 0.99489
+     "equity": 0.98465
     },
     {
      "date": "2025-11-25",
-     "equity": 1.00544
+     "equity": 0.99509
     },
     {
      "date": "2025-11-26",
-     "equity": 1.016
+     "equity": 1.00554
     },
     {
      "date": "2025-11-27",
-     "equity": 1.01691
+     "equity": 1.00644
     },
     {
      "date": "2025-11-28",
-     "equity": 1.02006
+     "equity": 1.00956
     },
     {
      "date": "2025-11-29",
-     "equity": 1.02006
+     "equity": 1.00956
     },
     {
      "date": "2025-11-30",
-     "equity": 1.01996
+     "equity": 1.00946
     },
     {
      "date": "2025-12-01",
-     "equity": 1.02047
+     "equity": 1.00997
     },
     {
      "date": "2025-12-02",
-     "equity": 1.02649
+     "equity": 1.01593
     },
     {
      "date": "2025-12-03",
-     "equity": 1.02711
+     "equity": 1.01653
     },
     {
      "date": "2025-12-04",
-     "equity": 1.03173
+     "equity": 1.02111
     },
     {
      "date": "2025-12-05",
-     "equity": 1.03224
+     "equity": 1.02162
     },
     {
      "date": "2025-12-06",
-     "equity": 1.03224
+     "equity": 1.02162
     },
     {
      "date": "2025-12-07",
-     "equity": 1.03214
+     "equity": 1.02152
     },
     {
      "date": "2025-12-08",
-     "equity": 1.03317
+     "equity": 1.02254
     },
     {
      "date": "2025-12-09",
-     "equity": 1.03369
+     "equity": 1.02305
     },
     {
      "date": "2025-12-10",
-     "equity": 1.03741
+     "equity": 1.02673
     },
     {
      "date": "2025-12-11",
-     "equity": 1.04156
+     "equity": 1.03084
     },
     {
      "date": "2025-12-12",
-     "equity": 1.03677
+     "equity": 1.0261
     },
     {
      "date": "2025-12-13",
-     "equity": 1.03677
+     "equity": 1.0261
     },
     {
      "date": "2025-12-14",
-     "equity": 1.03667
+     "equity": 1.026
     },
     {
      "date": "2025-12-15",
-     "equity": 1.04372
+     "equity": 1.03297
     },
     {
      "date": "2025-12-16",
-     "equity": 1.03787
+     "equity": 1.02719
     },
     {
      "date": "2025-12-17",
-     "equity": 1.03912
+     "equity": 1.02842
     },
     {
      "date": "2025-12-18",
-     "equity": 1.04431
+     "equity": 1.03356
     },
     {
      "date": "2025-12-19",
-     "equity": 1.04755
+     "equity": 1.03677
     },
     {
      "date": "2025-12-20",
-     "equity": 1.04755
+     "equity": 1.03677
     },
     {
      "date": "2025-12-21",
-     "equity": 1.04755
+     "equity": 1.03677
     },
     {
      "date": "2025-12-22",
-     "equity": 1.05059
+     "equity": 1.03977
     },
     {
      "date": "2025-12-23",
-     "equity": 1.05374
+     "equity": 1.04289
     },
     {
      "date": "2025-12-24",
-     "equity": 1.051
+     "equity": 1.04018
     },
     {
      "date": "2025-12-25",
-     "equity": 1.05121
+     "equity": 1.04039
     },
     {
      "date": "2025-12-26",
-     "equity": 1.05016
+     "equity": 1.03935
     },
     {
      "date": "2025-12-27",
-     "equity": 1.05016
+     "equity": 1.03935
     },
     {
      "date": "2025-12-28",
-     "equity": 1.05005
+     "equity": 1.03924
     },
     {
      "date": "2025-12-29",
-     "equity": 1.05226
+     "equity": 1.04143
     },
     {
      "date": "2025-12-30",
-     "equity": 1.0571
+     "equity": 1.04622
     },
     {
      "date": "2025-12-31",
-     "equity": 1.05097
+     "equity": 1.04015
     },
     {
      "date": "2026-01-01",
-     "equity": 1.05107
+     "equity": 1.04025
     },
     {
      "date": "2026-01-02",
-     "equity": 1.05948
+     "equity": 1.04858
     },
     {
      "date": "2026-01-03",
-     "equity": 1.05948
+     "equity": 1.04858
     },
     {
      "date": "2026-01-04",
-     "equity": 1.05906
+     "equity": 1.04816
     },
     {
      "date": "2026-01-05",
-     "equity": 1.06086
+     "equity": 1.04994
     },
     {
      "date": "2026-01-06",
-     "equity": 1.06202
+     "equity": 1.05109
     },
     {
      "date": "2026-01-07",
-     "equity": 1.05597
+     "equity": 1.0451
     },
     {
      "date": "2026-01-08",
-     "equity": 1.05639
+     "equity": 1.04552
     },
     {
      "date": "2026-01-09",
-     "equity": 1.05312
+     "equity": 1.04228
     },
     {
      "date": "2026-01-10",
-     "equity": 1.05312
+     "equity": 1.04228
     },
     {
      "date": "2026-01-11",
-     "equity": 1.0527
+     "equity": 1.04186
     },
     {
      "date": "2026-01-12",
-     "equity": 1.05207
+     "equity": 1.04124
     },
     {
      "date": "2026-01-13",
-     "equity": 1.04828
+     "equity": 1.03749
     },
     {
      "date": "2026-01-14",
-     "equity": 1.06138
+     "equity": 1.05046
     },
     {
      "date": "2026-01-15",
-     "equity": 1.05894
+     "equity": 1.04804
     },
     {
      "date": "2026-01-16",
-     "equity": 1.0547
+     "equity": 1.04385
     },
     {
      "date": "2026-01-17",
-     "equity": 1.0547
+     "equity": 1.04385
     },
     {
      "date": "2026-01-18",
-     "equity": 1.05555
+     "equity": 1.04468
     },
     {
      "date": "2026-01-19",
-     "equity": 1.05629
+     "equity": 1.04541
     },
     {
      "date": "2026-01-20",
-     "equity": 1.04752
+     "equity": 1.03674
     },
     {
      "date": "2026-01-21",
-     "equity": 1.04668
+     "equity": 1.03591
     },
     {
      "date": "2026-01-22",
-     "equity": 1.0583
+     "equity": 1.04741
     },
     {
      "date": "2026-01-23",
-     "equity": 1.0601
+     "equity": 1.04919
     },
     {
      "date": "2026-01-24",
-     "equity": 1.0601
+     "equity": 1.04919
     },
     {
      "date": "2026-01-25",
-     "equity": 1.06105
+     "equity": 1.05013
     },
     {
      "date": "2026-01-26",
-     "equity": 1.06753
+     "equity": 1.05654
     },
     {
      "date": "2026-01-27",
-     "equity": 1.07382
+     "equity": 1.06277
     },
     {
      "date": "2026-01-28",
-     "equity": 1.07103
+     "equity": 1.06001
     },
     {
      "date": "2026-01-29",
-     "equity": 1.07028
+     "equity": 1.05927
     },
     {
      "date": "2026-01-30",
-     "equity": 1.06632
+     "equity": 1.05535
     },
     {
      "date": "2026-01-31",
-     "equity": 1.06632
+     "equity": 1.05535
     },
     {
      "date": "2026-02-01",
-     "equity": 1.06622
+     "equity": 1.05524
     },
     {
      "date": "2026-02-02",
-     "equity": 1.07048
+     "equity": 1.05946
     },
     {
      "date": "2026-02-03",
-     "equity": 1.0602
+     "equity": 1.04929
     },
     {
      "date": "2026-02-04",
-     "equity": 1.06476
+     "equity": 1.0538
     },
     {
      "date": "2026-02-05",
-     "equity": 1.05156
+     "equity": 1.04074
     },
     {
      "date": "2026-02-06",
-     "equity": 1.06313
+     "equity": 1.05218
     },
     {
      "date": "2026-02-07",
-     "equity": 1.06313
+     "equity": 1.05218
     },
     {
      "date": "2026-02-08",
-     "equity": 1.06313
+     "equity": 1.05218
     },
     {
      "date": "2026-02-09",
-     "equity": 1.06844
+     "equity": 1.05745
     },
     {
      "date": "2026-02-10",
-     "equity": 1.0678
+     "equity": 1.05681
     },
     {
      "date": "2026-02-11",
-     "equity": 1.07026
+     "equity": 1.05924
     },
     {
      "date": "2026-02-12",
-     "equity": 1.06319
+     "equity": 1.05225
     },
     {
      "date": "2026-02-13",
-     "equity": 1.06383
+     "equity": 1.05288
     },
     {
      "date": "2026-02-14",
-     "equity": 1.06383
+     "equity": 1.05288
     },
     {
      "date": "2026-02-15",
-     "equity": 1.06362
+     "equity": 1.05267
     },
     {
      "date": "2026-02-16",
-     "equity": 1.06734
+     "equity": 1.05636
     },
     {
      "date": "2026-02-17",
-     "equity": 1.07321
+     "equity": 1.06217
     },
     {
      "date": "2026-02-18",
-     "equity": 1.07235
+     "equity": 1.06132
     },
     {
      "date": "2026-02-19",
-     "equity": 1.07064
+     "equity": 1.05962
     },
     {
      "date": "2026-02-20",
-     "equity": 1.07728
+     "equity": 1.06619
     },
     {
      "date": "2026-02-21",
-     "equity": 1.07728
+     "equity": 1.06619
     },
     {
      "date": "2026-02-22",
-     "equity": 1.07878
+     "equity": 1.06768
     },
     {
      "date": "2026-02-23",
-     "equity": 1.07932
+     "equity": 1.06821
     },
     {
      "date": "2026-02-24",
-     "equity": 1.08278
+     "equity": 1.07163
     },
     {
      "date": "2026-02-25",
-     "equity": 1.09588
+     "equity": 1.0846
     },
     {
      "date": "2026-02-26",
-     "equity": 1.09434
+     "equity": 1.08308
     },
     {
      "date": "2026-02-27",
-     "equity": 1.09062
+     "equity": 1.0794
     },
     {
      "date": "2026-02-28",
-     "equity": 1.09062
+     "equity": 1.0794
     },
     {
      "date": "2026-03-01",
-     "equity": 1.08822
+     "equity": 1.07702
     },
     {
      "date": "2026-03-02",
-     "equity": 1.08572
+     "equity": 1.07455
     },
     {
      "date": "2026-03-03",
-     "equity": 1.0639
+     "equity": 1.05295
     },
     {
      "date": "2026-03-04",
-     "equity": 1.07241
+     "equity": 1.06137
     },
     {
      "date": "2026-03-05",
-     "equity": 1.06587
+     "equity": 1.0549
     },
     {
      "date": "2026-03-06",
-     "equity": 1.06246
+     "equity": 1.05152
     },
     {
      "date": "2026-03-07",
-     "equity": 1.06246
+     "equity": 1.05152
     },
     {
      "date": "2026-03-08",
-     "equity": 1.05884
+     "equity": 1.04795
     },
     {
      "date": "2026-03-09",
-     "equity": 1.05577
+     "equity": 1.04491
     },
     {
      "date": "2026-03-10",
-     "equity": 1.06707
+     "equity": 1.05609
     },
     {
      "date": "2026-03-11",
-     "equity": 1.05992
+     "equity": 1.04901
     },
     {
      "date": "2026-03-12",
-     "equity": 1.05653
+     "equity": 1.04566
     },
     {
      "date": "2026-03-13",
-     "equity": 1.05516
+     "equity": 1.0443
     },
     {
      "date": "2026-03-14",
-     "equity": 1.05516
+     "equity": 1.0443
     },
     {
      "date": "2026-03-15",
-     "equity": 1.05611
+     "equity": 1.04524
     },
     {
      "date": "2026-03-16",
-     "equity": 1.06223
+     "equity": 1.0513
     },
     {
      "date": "2026-03-17",
-     "equity": 1.07466
+     "equity": 1.0636
     },
     {
      "date": "2026-03-18",
-     "equity": 1.06391
+     "equity": 1.05296
     },
     {
      "date": "2026-03-19",
-     "equity": 1.05859
+     "equity": 1.0477
     },
     {
      "date": "2026-03-20",
-     "equity": 1.0461
+     "equity": 1.03533
     },
     {
      "date": "2026-03-21",
-     "equity": 1.0461
+     "equity": 1.03533
     },
     {
      "date": "2026-03-22",
-     "equity": 1.046
+     "equity": 1.03523
     },
     {
      "date": "2026-03-23",
-     "equity": 1.05259
+     "equity": 1.04175
     },
     {
      "date": "2026-03-24",
-     "equity": 1.0608
+     "equity": 1.04988
     },
     {
      "date": "2026-03-25",
-     "equity": 1.06356
+     "equity": 1.05261
     },
     {
      "date": "2026-03-26",
-     "equity": 1.0576
+     "equity": 1.04671
     },
     {
      "date": "2026-03-27",
-     "equity": 1.06056
+     "equity": 1.04964
     },
     {
      "date": "2026-03-28",
-     "equity": 1.06056
+     "equity": 1.04964
     },
     {
      "date": "2026-03-29",
-     "equity": 1.0595
+     "equity": 1.04859
     },
     {
      "date": "2026-03-30",
-     "equity": 1.06427
+     "equity": 1.05331
     },
     {
      "date": "2026-03-31",
-     "equity": 1.07715
+     "equity": 1.06606
     },
     {
      "date": "2026-04-01",
-     "equity": 1.08264
+     "equity": 1.0715
     },
     {
      "date": "2026-04-02",
-     "equity": 1.0861
+     "equity": 1.07492
     },
     {
      "date": "2026-04-03",
-     "equity": 1.0848
+     "equity": 1.07363
     },
     {
      "date": "2026-04-04",
-     "equity": 1.0848
+     "equity": 1.07363
     },
     {
      "date": "2026-04-05",
-     "equity": 1.08458
+     "equity": 1.07342
     },
     {
      "date": "2026-04-06",
-     "equity": 1.08578
+     "equity": 1.0746
     },
     {
      "date": "2026-04-07",
-     "equity": 1.09262
+     "equity": 1.08137
     },
     {
      "date": "2026-04-08",
-     "equity": 1.10464
+     "equity": 1.09327
     },
     {
      "date": "2026-04-09",
-     "equity": 1.10618
+     "equity": 1.0948
     },
     {
      "date": "2026-04-10",
-     "equity": 1.1147
+     "equity": 1.10323
     },
     {
      "date": "2026-04-11",
-     "equity": 1.1147
+     "equity": 1.10323
     },
     {
      "date": "2026-04-12",
-     "equity": 1.11214
+     "equity": 1.10069
     },
     {
      "date": "2026-04-13",
-     "equity": 1.12192
+     "equity": 1.11037
     },
     {
      "date": "2026-04-14",
-     "equity": 1.12776
+     "equity": 1.11615
     },
     {
      "date": "2026-04-15",
-     "equity": 1.12967
+     "equity": 1.11805
     },
     {
      "date": "2026-04-16",
-     "equity": 1.13137
+     "equity": 1.11972
     },
     {
      "date": "2026-04-17",
-     "equity": 1.13442
+     "equity": 1.12275
     },
     {
      "date": "2026-04-18",
-     "equity": 1.1351
+     "equity": 1.12342
     },
     {
      "date": "2026-04-19",
-     "equity": 1.13408
+     "equity": 1.12241
     },
     {
      "date": "2026-04-20",
-     "equity": 1.13465
+     "equity": 1.12297
     },
     {
      "date": "2026-04-21",
-     "equity": 1.12898
+     "equity": 1.11736
     },
     {
      "date": "2026-04-22",
-     "equity": 1.12627
+     "equity": 1.11467
     },
     {
      "date": "2026-04-23",
-     "equity": 1.12063
+     "equity": 1.1091
     },
     {
      "date": "2026-04-24",
-     "equity": 1.12445
+     "equity": 1.11287
     },
     {
      "date": "2026-04-25",
-     "equity": 1.12445
+     "equity": 1.11287
     },
     {
      "date": "2026-04-26",
-     "equity": 1.12388
+     "equity": 1.11231
     },
     {
      "date": "2026-04-27",
-     "equity": 1.12152
+     "equity": 1.10998
     },
     {
      "date": "2026-04-28",
-     "equity": 1.1232
+     "equity": 1.11164
     },
     {
      "date": "2026-04-29",
-     "equity": 1.11602
+     "equity": 1.10453
     },
     {
      "date": "2026-04-30",
-     "equity": 1.12439
+     "equity": 1.11281
     },
     {
      "date": "2026-05-01",
-     "equity": 1.12765
+     "equity": 1.11604
     },
     {
      "date": "2026-05-02",
-     "equity": 1.12765
+     "equity": 1.11604
     },
     {
      "date": "2026-05-03",
-     "equity": 1.12799
+     "equity": 1.11638
     },
     {
      "date": "2026-05-04",
-     "equity": 1.11772
+     "equity": 1.10622
     },
     {
      "date": "2026-05-05",
-     "equity": 1.11571
+     "equity": 1.10423
     },
     {
      "date": "2026-05-06",
-     "equity": 1.12553
+     "equity": 1.11394
     },
     {
      "date": "2026-05-07",
-     "equity": 1.11832
+     "equity": 1.10681
     },
     {
      "date": "2026-05-08",
-     "equity": 1.11978
+     "equity": 1.10825
     },
     {
      "date": "2026-05-09",
-     "equity": 1.11978
+     "equity": 1.10825
     },
     {
      "date": "2026-05-10",
-     "equity": 1.11899
+     "equity": 1.10748
     },
     {
      "date": "2026-05-11",
-     "equity": 1.12269
+     "equity": 1.11113
     },
     {
      "date": "2026-05-12",
-     "equity": 1.11539
+     "equity": 1.10391
     },
     {
      "date": "2026-05-13",
-     "equity": 1.12164
+     "equity": 1.11009
     },
     {
      "date": "2026-05-14",
-     "equity": 1.13218
+     "equity": 1.12053
     },
     {
      "date": "2026-05-15",
-     "equity": 1.11259
+     "equity": 1.10114
     },
     {
      "date": "2026-05-16",
-     "equity": 1.11259
+     "equity": 1.10114
     },
     {
      "date": "2026-05-17",
-     "equity": 1.11237
+     "equity": 1.10092
     },
     {
      "date": "2026-05-18",
-     "equity": 1.12461
+     "equity": 1.11303
     },
     {
      "date": "2026-05-19",
-     "equity": 1.12146
+     "equity": 1.10991
     },
     {
      "date": "2026-05-20",
-     "equity": 1.12762
+     "equity": 1.11602
     },
     {
      "date": "2026-05-21",
-     "equity": 1.13022
+     "equity": 1.11858
     },
     {
      "date": "2026-05-22",
-     "equity": 1.13033
+     "equity": 1.1187
     },
     {
      "date": "2026-05-23",
-     "equity": 1.13033
+     "equity": 1.1187
     },
     {
      "date": "2026-05-24",
-     "equity": 1.13191
+     "equity": 1.12026
     },
     {
      "date": "2026-05-25",
-     "equity": 1.13406
+     "equity": 1.12239
     },
     {
      "date": "2026-05-26",
-     "equity": 1.12953
+     "equity": 1.1179
     },
     {
      "date": "2026-05-27",
-     "equity": 1.12219
+     "equity": 1.11064
     },
     {
      "date": "2026-05-28",
-     "equity": 1.12488
+     "equity": 1.1133
     },
     {
      "date": "2026-05-29",
-     "equity": 1.13062
+     "equity": 1.11898
     },
     {
      "date": "2026-05-30",
-     "equity": 1.13062
+     "equity": 1.11898
     },
     {
      "date": "2026-05-31",
-     "equity": 1.13016
+     "equity": 1.11853
     },
     {
      "date": "2026-06-01",
-     "equity": 1.12598
+     "equity": 1.11439
     },
     {
      "date": "2026-06-02",
-     "equity": 1.12283
+     "equity": 1.11127
     },
     {
      "date": "2026-06-03",
-     "equity": 1.11093
+     "equity": 1.09949
     },
     {
      "date": "2026-06-04",
-     "equity": 1.11393
+     "equity": 1.10246
     },
     {
      "date": "2026-06-05",
-     "equity": 1.1088
+     "equity": 1.09739
     },
     {
      "date": "2026-06-06",
-     "equity": 1.1088
+     "equity": 1.09739
     },
     {
      "date": "2026-06-07",
-     "equity": 1.10869
+     "equity": 1.09728
     },
     {
      "date": "2026-06-08",
-     "equity": 1.10936
+     "equity": 1.09794
     },
     {
      "date": "2026-06-09",
-     "equity": 1.11058
+     "equity": 1.09915
     },
     {
      "date": "2026-06-10",
-     "equity": 1.11302
+     "equity": 1.10156
     },
     {
      "date": "2026-06-11",
-     "equity": 1.12526
+     "equity": 1.11368
     },
     {
      "date": "2026-06-12",
-     "equity": 1.13247
+     "equity": 1.12081
     },
     {
      "date": "2026-06-13",
-     "equity": 1.13247
+     "equity": 1.12081
     },
     {
      "date": "2026-06-14",
-     "equity": 1.13405
+     "equity": 1.12238
     },
     {
      "date": "2026-06-15",
-     "equity": 1.14131
+     "equity": 1.12956
     },
     {
      "date": "2026-06-16",
-     "equity": 1.138
+     "equity": 1.12629
     },
     {
      "date": "2026-06-17",
-     "equity": 1.1314
+     "equity": 1.11975
     },
     {
      "date": "2026-06-18",
-     "equity": 1.12823
+     "equity": 1.11662
     },
     {
      "date": "2026-06-19",
-     "equity": 1.1271
+     "equity": 1.1155
     },
     {
      "date": "2026-06-20",
-     "equity": 1.1271
+     "equity": 1.1155
     },
     {
      "date": "2026-06-21",
-     "equity": 1.12654
+     "equity": 1.11494
     },
     {
      "date": "2026-06-22",
-     "equity": 1.12575
+     "equity": 1.11416
     },
     {
      "date": "2026-06-23",
-     "equity": 1.12215
+     "equity": 1.1106
     },
     {
      "date": "2026-06-24",
-     "equity": 1.12181
+     "equity": 1.11026
     },
     {
      "date": "2026-06-25",
-     "equity": 1.12922
+     "equity": 1.11759
     },
     {
      "date": "2026-06-26",
-     "equity": 1.13723
+     "equity": 1.12553
     },
     {
      "date": "2026-06-27",
-     "equity": 1.13723
+     "equity": 1.12553
     },
     {
      "date": "2026-06-28",
-     "equity": 1.13701
+     "equity": 1.1253
     },
     {
      "date": "2026-06-29",
-     "equity": 1.13621
+     "equity": 1.12451
     },
     {
      "date": "2026-06-30",
-     "equity": 1.13666
+     "equity": 1.12496
     },
     {
      "date": "2026-07-01",
-     "equity": 1.14007
+     "equity": 1.12834
     },
     {
      "date": "2026-07-02",
-     "equity": 1.15672
+     "equity": 1.14481
     },
     {
      "date": "2026-07-03",
-     "equity": 1.16007
+     "equity": 1.14813
     },
     {
      "date": "2026-07-04",
-     "equity": 1.16007
+     "equity": 1.14813
     },
     {
      "date": "2026-07-05",
-     "equity": 1.16007
+     "equity": 1.14813
     },
     {
      "date": "2026-07-06",
-     "equity": 1.15462
+     "equity": 1.14274
     },
     {
      "date": "2026-07-07",
-     "equity": 1.15462
+     "equity": 1.14274
     },
     {
      "date": "2026-07-08",
-     "equity": 1.14388
+     "equity": 1.13211
     },
     {
      "date": "2026-07-09",
-     "equity": 1.14995
+     "equity": 1.13811
     },
     {
      "date": "2026-07-10",
-     "equity": 1.15294
+     "equity": 1.14107
     },
     {
      "date": "2026-07-11",
-     "equity": 1.15294
+     "equity": 1.14107
     },
     {
      "date": "2026-07-12",
-     "equity": 1.15247
+     "equity": 1.14061
     },
     {
      "date": "2026-07-13",
-     "equity": 1.15063
+     "equity": 1.13879
     },
     {
      "date": "2026-07-14",
-     "equity": 1.15466
+     "equity": 1.14277
     },
     {
      "date": "2026-07-15",
-     "equity": 1.16101
+     "equity": 1.14906
     },
     {
      "date": "2026-07-16",
-     "equity": 1.16136
+     "equity": 1.1494
     },
     {
      "date": "2026-07-17",
-     "equity": 1.16391
+     "equity": 1.15193
     },
     {
      "date": "2026-07-18",
-     "equity": 1.16391
+     "equity": 1.15193
     },
     {
      "date": "2026-07-19",
-     "equity": 1.16345
+     "equity": 1.15147
     },
     {
      "date": "2026-07-20",
-     "equity": 1.16752
+     "equity": 1.1555
     },
     {
      "date": "2026-07-21",
-     "equity": 1.16974
+     "equity": 1.1577
     },
     {
      "date": "2026-07-22",
-     "equity": 1.17547
+     "equity": 1.16337
     },
     {
      "date": "2026-07-23",
-     "equity": 1.16336
+     "equity": 1.15139
     },
     {
      "date": "2026-07-24",
-     "equity": 1.16836
+     "equity": 1.15634
     },
     {
      "date": "2026-07-25",
-     "equity": 1.16836
+     "equity": 1.15634
     },
     {
      "date": "2026-07-26",
-     "equity": 1.16965
+     "equity": 1.15761
     },
     {
      "date": "2026-07-27",
-     "equity": 1.17409
+     "equity": 1.16201
     },
     {
      "date": "2026-07-28",
-     "equity": 1.17809
+     "equity": 1.16596
     },
     {
      "date": "2026-07-29",
-     "equity": 1.1762
+     "equity": 1.16409
     },
     {
      "date": "2026-07-30",
-     "equity": 1.17949
+     "equity": 1.16735
     },
     {
      "date": "2026-07-31",
-     "equity": 1.1815
+     "equity": 1.16934
     },
     {
      "date": "2026-08-01",
-     "equity": 1.1815
+     "equity": 1.16934
     },
     {
      "date": "2026-08-02",
-     "equity": 1.18185
+     "equity": 1.16969
     },
     {
      "date": "2026-08-03",
-     "equity": 1.18729
+     "equity": 1.17507
     },
     {
      "date": "2026-08-04",
-     "equity": 1.18895
+     "equity": 1.17671
     },
     {
      "date": "2026-08-05",
-     "equity": 1.18562
+     "equity": 1.17342
     },
     {
      "date": "2026-08-06",
-     "equity": 1.18705
+     "equity": 1.17483
     },
     {
      "date": "2026-08-07",
-     "equity": 1.18764
+     "equity": 1.17541
     },
     {
      "date": "2026-08-08",
-     "equity": 1.18764
+     "equity": 1.17541
     },
     {
      "date": "2026-08-09",
-     "equity": 1.18752
+     "equity": 1.1753
     },
     {
      "date": "2026-08-10",
-     "equity": 1.17909
+     "equity": 1.16695
     },
     {
      "date": "2026-08-11",
-     "equity": 1.17119
+     "equity": 1.15913
     },
     {
      "date": "2026-08-12",
-     "equity": 1.16861
+     "equity": 1.15658
     },
     {
      "date": "2026-08-13",
-     "equity": 1.17504
+     "equity": 1.16295
     },
     {
      "date": "2026-08-14",
-     "equity": 1.17763
+     "equity": 1.1655
     },
     {
      "date": "2026-08-15",
-     "equity": 1.17763
+     "equity": 1.1655
     },
     {
      "date": "2026-08-16",
-     "equity": 1.17786
+     "equity": 1.16574
     },
     {
      "date": "2026-08-17",
-     "equity": 1.17091
+     "equity": 1.15886
     },
     {
      "date": "2026-08-18",
-     "equity": 1.16482
+     "equity": 1.15283
     },
     {
      "date": "2026-08-19",
-     "equity": 1.17263
+     "equity": 1.16056
     },
     {
      "date": "2026-08-20",
-     "equity": 1.1731
+     "equity": 1.16102
     },
     {
      "date": "2026-08-21",
-     "equity": 1.17849
+     "equity": 1.16636
     },
     {
      "date": "2026-08-22",
-     "equity": 1.17849
+     "equity": 1.16636
     },
     {
      "date": "2026-08-23",
-     "equity": 1.17885
+     "equity": 1.16671
     },
     {
      "date": "2026-08-24",
-     "equity": 1.17696
+     "equity": 1.16485
     },
     {
      "date": "2026-08-25",
-     "equity": 1.18178
+     "equity": 1.16962
     },
     {
      "date": "2026-08-26",
-     "equity": 1.17859
+     "equity": 1.16646
     },
     {
      "date": "2026-08-27",
-     "equity": 1.17518
+     "equity": 1.16308
     },
     {
      "date": "2026-08-28",
-     "equity": 1.16871
+     "equity": 1.15668
     },
     {
      "date": "2026-08-29",
-     "equity": 1.16871
+     "equity": 1.15668
     },
     {
      "date": "2026-08-30",
-     "equity": 1.16883
+     "equity": 1.1568
     },
     {
      "date": "2026-08-31",
-     "equity": 1.1714
+     "equity": 1.15934
     },
     {
      "date": "2026-09-01",
-     "equity": 1.16543
+     "equity": 1.15343
     },
     {
      "date": "2026-09-02",
-     "equity": 1.17219
+     "equity": 1.16012
     },
     {
      "date": "2026-09-03",
-     "equity": 1.18145
+     "equity": 1.16929
     },
     {
      "date": "2026-09-04",
-     "equity": 1.17861
+     "equity": 1.16648
     },
     {
      "date": "2026-09-05",
-     "equity": 1.17838
+     "equity": 1.16625
     },
     {
      "date": "2026-09-06",
-     "equity": 1.17873
+     "equity": 1.1666
     },
     {
      "date": "2026-09-07",
-     "equity": 1.17826
+     "equity": 1.16613
     },
     {
      "date": "2026-09-08",
-     "equity": 1.17484
+     "equity": 1.16275
     },
     {
      "date": "2026-09-09",
-     "equity": 1.16603
+     "equity": 1.15403
     },
     {
      "date": "2026-09-10",
-     "equity": 1.16615
+     "equity": 1.15414
     },
     {
      "date": "2026-09-11",
-     "equity": 1.16871
+     "equity": 1.15668
     },
     {
      "date": "2026-09-12",
-     "equity": 1.16859
+     "equity": 1.15657
     },
     {
      "date": "2026-09-13",
-     "equity": 1.16848
-    },
-    {
-     "date": "2026-09-14",
-     "equity": 1.16345
-    },
-    {
-     "date": "2026-09-15",
-     "equity": 1.16124
-    },
-    {
-     "date": "2026-09-16",
-     "equity": 1.16008
-    },
-    {
-     "date": "2026-09-17",
-     "equity": 1.16635
-    },
-    {
-     "date": "2026-09-18",
-     "equity": 1.15457
-    },
-    {
-     "date": "2026-09-19",
-     "equity": 1.15491
-    },
-    {
-     "date": "2026-09-20",
-     "equity": 1.15399
-    },
-    {
-     "date": "2026-09-21",
-     "equity": 1.15918
-    },
-    {
-     "date": "2026-09-22",
-     "equity": 1.15825
-    },
-    {
-     "date": "2026-09-23",
-     "equity": 1.14713
-    },
-    {
-     "date": "2026-09-24",
-     "equity": 1.14794
-    },
-    {
-     "date": "2026-09-25",
-     "equity": 1.15402
-    },
-    {
-     "date": "2026-09-26",
-     "equity": 1.15402
-    },
-    {
-     "date": "2026-09-27",
-     "equity": 1.15356
-    },
-    {
-     "date": "2026-09-28",
-     "equity": 1.15587
-    },
-    {
-     "date": "2026-09-29",
-     "equity": 1.1487
-    },
-    {
-     "date": "2026-09-30",
-     "equity": 1.14514
-    },
-    {
-     "date": "2026-10-01",
-     "equity": 1.13964
-    },
-    {
-     "date": "2026-10-02",
-     "equity": 1.1393
-    },
-    {
-     "date": "2026-10-03",
-     "equity": 1.1393
-    },
-    {
-     "date": "2026-10-04",
-     "equity": 1.13942
-    },
-    {
-     "date": "2026-10-05",
-     "equity": 1.14226
-    },
-    {
-     "date": "2026-10-06",
-     "equity": 1.14478
-    },
-    {
-     "date": "2026-10-07",
-     "equity": 1.1434
-    },
-    {
-     "date": "2026-10-08",
-     "equity": 1.14512
-    },
-    {
-     "date": "2026-10-09",
-     "equity": 1.14661
-    },
-    {
-     "date": "2026-10-10",
-     "equity": 1.14672
-    },
-    {
-     "date": "2026-10-11",
-     "equity": 1.14672
-    },
-    {
-     "date": "2026-10-12",
-     "equity": 1.14615
-    },
-    {
-     "date": "2026-10-13",
-     "equity": 1.14535
-    },
-    {
-     "date": "2026-10-14",
-     "equity": 1.14569
-    },
-    {
-     "date": "2026-10-15",
-     "equity": 1.14729
-    },
-    {
-     "date": "2026-10-16",
-     "equity": 1.14856
-    },
-    {
-     "date": "2026-10-17",
-     "equity": 1.14856
-    },
-    {
-     "date": "2026-10-18",
-     "equity": 1.14856
-    },
-    {
-     "date": "2026-10-19",
-     "equity": 1.14626
-    },
-    {
-     "date": "2026-10-20",
-     "equity": 1.14855
-    },
-    {
-     "date": "2026-10-21",
-     "equity": 1.14901
-    },
-    {
-     "date": "2026-10-22",
-     "equity": 1.14717
-    },
-    {
-     "date": "2026-10-23",
-     "equity": 1.14591
-    },
-    {
-     "date": "2026-10-24",
-     "equity": 1.14591
-    },
-    {
-     "date": "2026-10-25",
-     "equity": 1.14625
-    },
-    {
-     "date": "2026-10-26",
-     "equity": 1.14534
-    },
-    {
-     "date": "2026-10-27",
-     "equity": 1.14511
-    },
-    {
-     "date": "2026-10-28",
-     "equity": 1.14534
-    },
-    {
-     "date": "2026-10-29",
-     "equity": 1.14614
-    },
-    {
-     "date": "2026-10-30",
-     "equity": 1.14442
-    },
-    {
-     "date": "2026-10-31",
-     "equity": 1.14453
-    },
-    {
-     "date": "2026-11-01",
-     "equity": 1.14453
-    },
-    {
-     "date": "2026-11-02",
-     "equity": 1.14762
-    },
-    {
-     "date": "2026-11-03",
-     "equity": 1.14659
-    },
-    {
-     "date": "2026-11-04",
-     "equity": 1.15439
-    },
-    {
-     "date": "2026-11-05",
-     "equity": 1.15323
-    },
-    {
-     "date": "2026-11-06",
-     "equity": 1.15254
-    },
-    {
-     "date": "2026-11-07",
-     "equity": 1.15266
-    },
-    {
-     "date": "2026-11-08",
-     "equity": 1.15266
-    },
-    {
-     "date": "2026-11-09",
-     "equity": 1.15692
-    },
-    {
-     "date": "2026-11-10",
-     "equity": 1.15623
-    },
-    {
-     "date": "2026-11-11",
-     "equity": 1.15669
-    },
-    {
-     "date": "2026-11-12",
-     "equity": 1.15461
-    },
-    {
-     "date": "2026-11-13",
-     "equity": 1.15657
-    },
-    {
-     "date": "2026-11-14",
      "equity": 1.15645
     },
     {
-     "date": "2026-11-15",
-     "equity": 1.15657
+     "date": "2026-09-14",
+     "equity": 1.15148
     },
     {
-     "date": "2026-11-16",
-     "equity": 1.1531
+     "date": "2026-09-15",
+     "equity": 1.14929
     },
     {
-     "date": "2026-11-17",
-     "equity": 1.14699
+     "date": "2026-09-16",
+     "equity": 1.14814
     },
     {
-     "date": "2026-11-18",
-     "equity": 1.1432
+     "date": "2026-09-17",
+     "equity": 1.15434
     },
     {
-     "date": "2026-11-19",
-     "equity": 1.13806
+     "date": "2026-09-18",
+     "equity": 1.14268
     },
     {
-     "date": "2026-11-20",
-     "equity": 1.13237
+     "date": "2026-09-19",
+     "equity": 1.14302
     },
     {
-     "date": "2026-11-21",
-     "equity": 1.13248
+     "date": "2026-09-20",
+     "equity": 1.14211
     },
     {
-     "date": "2026-11-22",
-     "equity": 1.1326
+     "date": "2026-09-21",
+     "equity": 1.14725
     },
     {
-     "date": "2026-11-23",
-     "equity": 1.13667
+     "date": "2026-09-22",
+     "equity": 1.14633
     },
     {
-     "date": "2026-11-24",
-     "equity": 1.13633
+     "date": "2026-09-23",
+     "equity": 1.13533
     },
     {
-     "date": "2026-11-25",
-     "equity": 1.13508
+     "date": "2026-09-24",
+     "equity": 1.13612
     },
     {
-     "date": "2026-11-26",
-     "equity": 1.13951
+     "date": "2026-09-25",
+     "equity": 1.14214
     },
     {
-     "date": "2026-11-27",
-     "equity": 1.14247
+     "date": "2026-09-26",
+     "equity": 1.14214
     },
     {
-     "date": "2026-11-28",
-     "equity": 1.14247
+     "date": "2026-09-27",
+     "equity": 1.14169
     },
     {
-     "date": "2026-11-29",
-     "equity": 1.14247
+     "date": "2026-09-28",
+     "equity": 1.14397
     },
     {
-     "date": "2026-11-30",
-     "equity": 1.1419
+     "date": "2026-09-29",
+     "equity": 1.13688
     },
     {
-     "date": "2026-12-01",
-     "equity": 1.14167
+     "date": "2026-09-30",
+     "equity": 1.13335
     },
     {
-     "date": "2026-12-02",
-     "equity": 1.14373
+     "date": "2026-10-01",
+     "equity": 1.12791
     },
     {
-     "date": "2026-12-03",
-     "equity": 1.14178
+     "date": "2026-10-02",
+     "equity": 1.12757
     },
     {
-     "date": "2026-12-04",
-     "equity": 1.14213
+     "date": "2026-10-03",
+     "equity": 1.12757
     },
     {
-     "date": "2026-12-05",
-     "equity": 1.14178
+     "date": "2026-10-04",
+     "equity": 1.12769
     },
     {
-     "date": "2026-12-06",
-     "equity": 1.14213
+     "date": "2026-10-05",
+     "equity": 1.13051
     },
     {
-     "date": "2026-12-07",
-     "equity": 1.14258
+     "date": "2026-10-06",
+     "equity": 1.13299
     },
     {
-     "date": "2026-12-08",
-     "equity": 1.1411
+     "date": "2026-10-07",
+     "equity": 1.13163
     },
     {
-     "date": "2026-12-09",
-     "equity": 1.14269
+     "date": "2026-10-08",
+     "equity": 1.13333
     },
     {
-     "date": "2026-12-10",
-     "equity": 1.13538
+     "date": "2026-10-09",
+     "equity": 1.1348
     },
     {
-     "date": "2026-12-11",
-     "equity": 1.13527
+     "date": "2026-10-10",
+     "equity": 1.13492
     },
     {
-     "date": "2026-12-12",
-     "equity": 1.13527
+     "date": "2026-10-11",
+     "equity": 1.13492
     },
     {
-     "date": "2026-12-13",
-     "equity": 1.13527
+     "date": "2026-10-12",
+     "equity": 1.13435
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-10-13",
      "equity": 1.13356
     },
     {
+     "date": "2026-10-14",
+     "equity": 1.1339
+    },
+    {
+     "date": "2026-10-15",
+     "equity": 1.13548
+    },
+    {
+     "date": "2026-10-16",
+     "equity": 1.13673
+    },
+    {
+     "date": "2026-10-17",
+     "equity": 1.13673
+    },
+    {
+     "date": "2026-10-18",
+     "equity": 1.13673
+    },
+    {
+     "date": "2026-10-19",
+     "equity": 1.13446
+    },
+    {
+     "date": "2026-10-20",
+     "equity": 1.13673
+    },
+    {
+     "date": "2026-10-21",
+     "equity": 1.13718
+    },
+    {
+     "date": "2026-10-22",
+     "equity": 1.13536
+    },
+    {
+     "date": "2026-10-23",
+     "equity": 1.13411
+    },
+    {
+     "date": "2026-10-24",
+     "equity": 1.13411
+    },
+    {
+     "date": "2026-10-25",
+     "equity": 1.13446
+    },
+    {
+     "date": "2026-10-26",
+     "equity": 1.13355
+    },
+    {
+     "date": "2026-10-27",
+     "equity": 1.13332
+    },
+    {
+     "date": "2026-10-28",
+     "equity": 1.13355
+    },
+    {
+     "date": "2026-10-29",
+     "equity": 1.13434
+    },
+    {
+     "date": "2026-10-30",
+     "equity": 1.13264
+    },
+    {
+     "date": "2026-10-31",
+     "equity": 1.13275
+    },
+    {
+     "date": "2026-11-01",
+     "equity": 1.13275
+    },
+    {
+     "date": "2026-11-02",
+     "equity": 1.13581
+    },
+    {
+     "date": "2026-11-03",
+     "equity": 1.13479
+    },
+    {
+     "date": "2026-11-04",
+     "equity": 1.14251
+    },
+    {
+     "date": "2026-11-05",
+     "equity": 1.14136
+    },
+    {
+     "date": "2026-11-06",
+     "equity": 1.14068
+    },
+    {
+     "date": "2026-11-07",
+     "equity": 1.14079
+    },
+    {
+     "date": "2026-11-08",
+     "equity": 1.14079
+    },
+    {
+     "date": "2026-11-09",
+     "equity": 1.14501
+    },
+    {
+     "date": "2026-11-10",
+     "equity": 1.14433
+    },
+    {
+     "date": "2026-11-11",
+     "equity": 1.14478
+    },
+    {
+     "date": "2026-11-12",
+     "equity": 1.14272
+    },
+    {
+     "date": "2026-11-13",
+     "equity": 1.14467
+    },
+    {
+     "date": "2026-11-14",
+     "equity": 1.14455
+    },
+    {
+     "date": "2026-11-15",
+     "equity": 1.14467
+    },
+    {
+     "date": "2026-11-16",
+     "equity": 1.14123
+    },
+    {
+     "date": "2026-11-17",
+     "equity": 1.13518
+    },
+    {
+     "date": "2026-11-18",
+     "equity": 1.13144
+    },
+    {
+     "date": "2026-11-19",
+     "equity": 1.12635
+    },
+    {
+     "date": "2026-11-20",
+     "equity": 1.12071
+    },
+    {
+     "date": "2026-11-21",
+     "equity": 1.12083
+    },
+    {
+     "date": "2026-11-22",
+     "equity": 1.12094
+    },
+    {
+     "date": "2026-11-23",
+     "equity": 1.12497
+    },
+    {
+     "date": "2026-11-24",
+     "equity": 1.12464
+    },
+    {
+     "date": "2026-11-25",
+     "equity": 1.1234
+    },
+    {
+     "date": "2026-11-26",
+     "equity": 1.12778
+    },
+    {
+     "date": "2026-11-27",
+     "equity": 1.13071
+    },
+    {
+     "date": "2026-11-28",
+     "equity": 1.13071
+    },
+    {
+     "date": "2026-11-29",
+     "equity": 1.13071
+    },
+    {
+     "date": "2026-11-30",
+     "equity": 1.13015
+    },
+    {
+     "date": "2026-12-01",
+     "equity": 1.12992
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 1.13196
+    },
+    {
+     "date": "2026-12-03",
+     "equity": 1.13003
+    },
+    {
+     "date": "2026-12-04",
+     "equity": 1.13037
+    },
+    {
+     "date": "2026-12-05",
+     "equity": 1.13003
+    },
+    {
+     "date": "2026-12-06",
+     "equity": 1.13037
+    },
+    {
+     "date": "2026-12-07",
+     "equity": 1.13082
+    },
+    {
+     "date": "2026-12-08",
+     "equity": 1.12935
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 1.13093
+    },
+    {
+     "date": "2026-12-10",
+     "equity": 1.12369
+    },
+    {
+     "date": "2026-12-11",
+     "equity": 1.12358
+    },
+    {
+     "date": "2026-12-12",
+     "equity": 1.12358
+    },
+    {
+     "date": "2026-12-13",
+     "equity": 1.12358
+    },
+    {
+     "date": "2026-12-14",
+     "equity": 1.1219
+    },
+    {
      "date": "2026-12-15",
-     "equity": 1.13005
+     "equity": 1.11842
+    },
+    {
+     "date": "2026-12-16",
+     "equity": 1.11641
     }
    ],
    "maxDrawdown400d": {
-    "value": -0.04954,
+    "value": -0.05125,
     "from": "2026-08-04",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "allocation": {
     "date": "2026-12-17",
