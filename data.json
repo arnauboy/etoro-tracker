@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T06:17:13+00:00",
+ "generatedAt": "2026-12-22T06:18:29+00:00",
  "source": "eToro Public API (datos públicos de perfil)",
  "users": [
   {
@@ -47,8 +47,8 @@
       "Technology Services"
      ],
      "gain": 0.08,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -64,7 +64,7 @@
      "virtualCopiers": 0,
      "dailyDD": -3.99,
      "weeklyDD": -3.99,
-     "profitableWeeksPct": 33.33,
+     "profitableWeeksPct": 50.0,
      "profitableMonthsPct": 100.0,
      "peakToValley": -4.83,
      "peakToValleyStart": "2026-12-01T00:00:00",
@@ -83,9 +83,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 31.58,
      "totalTradedInstruments": 14,
-     "activeWeeks": 3,
+     "activeWeeks": 4,
      "firstActivity": "2026-12-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     },
@@ -109,8 +109,8 @@
       "Finance"
      ],
      "gain": -0.059499998,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -126,7 +126,7 @@
      "virtualCopiers": 0,
      "dailyDD": -8.52,
      "weeklyDD": -14.07,
-     "profitableWeeksPct": 50.0,
+     "profitableWeeksPct": 53.85,
      "profitableMonthsPct": 33.33,
      "peakToValley": -26.01,
      "peakToValleyStart": "2026-10-09T00:00:00",
@@ -145,9 +145,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 19.44,
      "totalTradedInstruments": 22,
-     "activeWeeks": 12,
+     "activeWeeks": 13,
      "firstActivity": "2026-10-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     },
@@ -171,8 +171,8 @@
       "Finance"
      ],
      "gain": -0.1304,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -188,7 +188,7 @@
      "virtualCopiers": 0,
      "dailyDD": -8.81,
      "weeklyDD": -14.07,
-     "profitableWeeksPct": 44.83,
+     "profitableWeeksPct": 46.67,
      "profitableMonthsPct": 28.57,
      "peakToValley": -27.39,
      "peakToValleyStart": "2026-07-06T00:00:00",
@@ -207,9 +207,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 16.36,
      "totalTradedInstruments": 25,
-     "activeWeeks": 29,
+     "activeWeeks": 30,
      "firstActivity": "2026-06-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     },
@@ -233,8 +233,8 @@
       "Technology Services"
      ],
      "gain": -0.1145,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -250,7 +250,7 @@
      "virtualCopiers": 0,
      "dailyDD": -10.2,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 47.06,
+     "profitableWeeksPct": 48.08,
      "profitableMonthsPct": 50.0,
      "peakToValley": -34.6,
      "peakToValleyStart": "2026-01-12T00:00:00",
@@ -269,9 +269,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 17.2,
      "totalTradedInstruments": 30,
-     "activeWeeks": 51,
+     "activeWeeks": 52,
      "firstActivity": "2026-01-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     },
@@ -294,9 +294,9 @@
       "Finance",
       "Technology Services"
      ],
-     "gain": -0.17719999,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "gain": -0.17729999,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -312,7 +312,7 @@
      "virtualCopiers": 0,
      "dailyDD": -10.2,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 47.27,
+     "profitableWeeksPct": 48.21,
      "profitableMonthsPct": 53.85,
      "peakToValley": -34.6,
      "peakToValleyStart": "2026-01-12T00:00:00",
@@ -332,8 +332,8 @@
      "topTradedInstrumentPct": 17.2,
      "totalTradedInstruments": 30,
      "activeWeeks": 53,
-     "firstActivity": "2025-12-20T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "firstActivity": "2025-12-21T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     },
@@ -357,8 +357,8 @@
       "Technology Services"
      ],
      "gain": 0.7522,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -374,7 +374,7 @@
      "virtualCopiers": 0,
      "dailyDD": -12.15,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 51.46,
+     "profitableWeeksPct": 51.92,
      "profitableMonthsPct": 58.33,
      "peakToValley": -44.42,
      "peakToValleyStart": "2025-02-18T00:00:00",
@@ -393,9 +393,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 15.82,
      "totalTradedInstruments": 35,
-     "activeWeeks": 103,
+     "activeWeeks": 104,
      "firstActivity": "2025-01-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     },
@@ -418,9 +418,9 @@
       "Miscellaneous",
       "Technology Services"
      ],
-     "gain": 0.78400004,
-     "dailyGain": 0.0735,
-     "thisWeekGain": 0.0924,
+     "gain": 0.7017,
+     "dailyGain": 0.0,
+     "thisWeekGain": 0.0,
      "fiveYearGain": 5.3725,
      "tenYearGain": 5.3725,
      "annualizedReturn": 0.6767,
@@ -436,7 +436,7 @@
      "virtualCopiers": 0,
      "dailyDD": -12.15,
      "weeklyDD": -20.19,
-     "profitableWeeksPct": 56.77,
+     "profitableWeeksPct": 57.05,
      "profitableMonthsPct": 63.89,
      "peakToValley": -44.42,
      "peakToValleyStart": "2025-02-18T00:00:00",
@@ -455,9 +455,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 15.82,
      "totalTradedInstruments": 35,
-     "activeWeeks": 105,
-     "firstActivity": "2024-12-20T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "activeWeeks": 106,
+     "firstActivity": "2024-12-21T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 185
     }
@@ -638,7 +638,7 @@
     },
     {
      "month": "2026-12",
-     "gain": 0.08
+     "gain": 0.0864
     }
    ],
    "yearly": [
@@ -656,15 +656,11 @@
     },
     {
      "year": "2026",
-     "gain": -0.114602
+     "gain": -0.109355
     }
    ],
-   "totalGain": 5.372559,
+   "totalGain": 5.410322,
    "equityCurve": [
-    {
-     "date": "2025-11-15",
-     "equity": 1.0
-    },
     {
      "date": "2025-11-16",
      "equity": 1.0
@@ -2260,6 +2256,10 @@
     {
      "date": "2026-12-19",
      "equity": 0.93681
+    },
+    {
+     "date": "2026-12-20",
+     "equity": 0.93681
     }
    ],
    "maxDrawdown400d": {
@@ -2268,65 +2268,58 @@
     "to": "2026-02-23"
    },
    "allocation": {
-    "date": "2026-12-21",
-    "cashPct": 0.3147,
-    "cashOfTotalEquityPct": 0.2288,
+    "date": "2026-12-22",
+    "cashPct": 0.2658,
+    "cashOfTotalEquityPct": 0.1922,
     "assets": [
      {
       "instrumentId": 7991,
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "valuePct": 0.3672,
-      "investedPct": 0.188
+      "valuePct": 0.3692,
+      "investedPct": 0.1879
      },
      {
       "instrumentId": 1150,
       "symbol": "LMND",
       "name": "Lemonade Inc.",
-      "valuePct": 0.1355,
-      "investedPct": 0.1659
+      "valuePct": 0.1357,
+      "investedPct": 0.1658
      },
      {
       "instrumentId": 8015,
       "symbol": "CNDX.L",
       "name": "iShares NASDAQ 100 UCITS ETF usd",
-      "valuePct": 0.1153,
-      "investedPct": 0.1563
+      "valuePct": 0.115,
+      "investedPct": 0.1562
+     },
+     {
+      "instrumentId": 9518,
+      "symbol": "HIMS",
+      "name": "Hims & Hers Health Inc",
+      "valuePct": 0.0721,
+      "investedPct": 0.0938
      },
      {
       "instrumentId": 8637,
       "symbol": "DUOL",
       "name": "Duolingo",
-      "valuePct": 0.0573,
+      "valuePct": 0.0571,
       "investedPct": 0.0516
      },
      {
       "instrumentId": 9255,
       "symbol": "SOFI",
       "name": "SoFi Technologies Inc",
-      "valuePct": 0.0552,
-      "investedPct": 0.0736
-     },
-     {
-      "instrumentId": 9518,
-      "symbol": "HIMS",
-      "name": "Hims & Hers Health Inc",
-      "valuePct": 0.0342,
-      "investedPct": 0.0419
-     },
-     {
-      "instrumentId": 9085,
-      "symbol": "RKLB",
-      "name": "Rocket Lab Corp",
-      "valuePct": 0.0034,
-      "investedPct": 0.0042
+      "valuePct": 0.0547,
+      "investedPct": 0.0735
      },
      {
       "instrumentId": 15736,
       "symbol": "BSP",
       "name": "Bending Spoons S.p.A",
-      "valuePct": 0.0031,
-      "investedPct": 0.0039
+      "valuePct": 0.004,
+      "investedPct": 0.0054
      }
     ]
    }
@@ -2370,25 +2363,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": -0.0055,
-     "dailyGain": 0.0064999997,
+     "gain": -0.0053,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 3,
      "maxMonthlyRiskScore": 2,
-     "copiers": 1297,
+     "copiers": 1302,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0109,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.020399999,
      "virtualCopiers": 0,
      "dailyDD": -0.64,
      "weeklyDD": -0.64,
-     "profitableWeeksPct": 33.33,
+     "profitableWeeksPct": 50.0,
      "profitableMonthsPct": 0.0,
      "peakToValley": -1.34,
      "peakToValleyStart": "2026-12-02T00:00:00",
@@ -2407,9 +2400,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 6.8,
      "totalTradedInstruments": 28,
-     "activeWeeks": 3,
+     "activeWeeks": 4,
      "firstActivity": "2026-12-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     },
@@ -2426,25 +2419,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": -0.0083,
-     "dailyGain": 0.0064999997,
+     "gain": -0.0081,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 3,
      "maxMonthlyRiskScore": 2,
-     "copiers": 1296,
+     "copiers": 1310,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0101,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.026600001,
      "virtualCopiers": 0,
      "dailyDD": -0.64,
      "weeklyDD": -2.09,
-     "profitableWeeksPct": 50.0,
+     "profitableWeeksPct": 53.85,
      "profitableMonthsPct": 33.33,
      "peakToValley": -2.44,
      "peakToValleyStart": "2026-11-09T00:00:00",
@@ -2463,9 +2456,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 6.6,
      "totalTradedInstruments": 29,
-     "activeWeeks": 12,
+     "activeWeeks": 13,
      "firstActivity": "2026-10-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     },
@@ -2482,25 +2475,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.0085,
-     "dailyGain": 0.0064999997,
+     "gain": 0.0087,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1297,
+     "copiers": 1309,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0109,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.025899999,
      "virtualCopiers": 0,
      "dailyDD": -1.06,
      "weeklyDD": -2.09,
-     "profitableWeeksPct": 55.17,
+     "profitableWeeksPct": 56.67,
      "profitableMonthsPct": 42.86,
      "peakToValley": -4.14,
      "peakToValleyStart": "2026-08-04T00:00:00",
@@ -2519,9 +2512,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 6.6,
      "totalTradedInstruments": 29,
-     "activeWeeks": 29,
+     "activeWeeks": 30,
      "firstActivity": "2026-06-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     },
@@ -2538,25 +2531,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.0847,
-     "dailyGain": 0.0064999997,
+     "gain": 0.0849,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1297,
+     "copiers": 1310,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0109,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.026600001,
      "virtualCopiers": 0,
      "dailyDD": -2.01,
      "weeklyDD": -2.66,
-     "profitableWeeksPct": 56.86,
+     "profitableWeeksPct": 57.69,
      "profitableMonthsPct": 58.33,
      "peakToValley": -4.53,
      "peakToValleyStart": "2026-02-25T00:00:00",
@@ -2575,9 +2568,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 5.99,
      "totalTradedInstruments": 30,
-     "activeWeeks": 51,
+     "activeWeeks": 52,
      "firstActivity": "2026-01-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     },
@@ -2594,25 +2587,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.0884,
-     "dailyGain": 0.0064999997,
+     "gain": 0.088599995,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1297,
+     "copiers": 1310,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0109,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.026600001,
      "virtualCopiers": 0,
      "dailyDD": -2.01,
      "weeklyDD": -2.66,
-     "profitableWeeksPct": 60.0,
+     "profitableWeeksPct": 60.71,
      "profitableMonthsPct": 61.54,
      "peakToValley": -4.53,
      "peakToValleyStart": "2026-02-25T00:00:00",
@@ -2632,8 +2625,8 @@
      "topTradedInstrumentPct": 5.69,
      "totalTradedInstruments": 30,
      "activeWeeks": 53,
-     "firstActivity": "2025-12-20T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "firstActivity": "2025-12-21T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     },
@@ -2650,25 +2643,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.4754,
-     "dailyGain": 0.0064999997,
+     "gain": 0.4757,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1297,
+     "copiers": 1302,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0109,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.020399999,
      "virtualCopiers": 0,
      "dailyDD": -3.24,
      "weeklyDD": -3.52,
-     "profitableWeeksPct": 67.96,
+     "profitableWeeksPct": 68.27,
      "profitableMonthsPct": 79.17,
      "peakToValley": -7.36,
      "peakToValleyStart": "2025-03-18T00:00:00",
@@ -2687,9 +2680,9 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 5.21,
      "totalTradedInstruments": 32,
-     "activeWeeks": 103,
+     "activeWeeks": 104,
      "firstActivity": "2025-01-01T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     },
@@ -2706,25 +2699,25 @@
      "sectorTags": [
       "Finance"
      ],
-     "gain": 0.4981,
-     "dailyGain": 0.0064999997,
+     "gain": 0.50009996,
+     "dailyGain": 0.0002,
      "thisWeekGain": 0.0002,
-     "fiveYearGain": 1.1099,
-     "tenYearGain": 1.1099,
-     "annualizedReturn": 0.2006,
+     "fiveYearGain": 1.1103,
+     "tenYearGain": 1.1103,
+     "annualizedReturn": 0.2007,
      "riskScore": 2,
      "maxDailyRiskScore": 4,
      "maxMonthlyRiskScore": 4,
-     "copiers": 1297,
+     "copiers": 1302,
      "copiedTrades": 0,
      "copyTradesPct": 0.0,
      "copyInvestmentPct": 0.0,
-     "baseLineCopiers": 1283,
-     "copiersGain": 0.0109,
+     "baseLineCopiers": 1276,
+     "copiersGain": 0.020399999,
      "virtualCopiers": 0,
      "dailyDD": -3.37,
      "weeklyDD": -3.89,
-     "profitableWeeksPct": 63.23,
+     "profitableWeeksPct": 63.46,
      "profitableMonthsPct": 77.78,
      "peakToValley": -8.29,
      "peakToValleyStart": "2024-05-28T00:00:00",
@@ -2743,15 +2736,15 @@
      "topTradedAssetClassId": 5,
      "topTradedInstrumentPct": 5.21,
      "totalTradedInstruments": 32,
-     "activeWeeks": 105,
-     "firstActivity": "2024-12-20T00:00:00",
-     "lastActivity": "2026-12-20T00:00:00",
+     "activeWeeks": 106,
+     "firstActivity": "2024-12-21T00:00:00",
+     "lastActivity": "2026-12-21T00:00:00",
      "activeWeeksPct": 100.0,
      "weeksSinceRegistration": 213
     }
    },
    "copiers": {
-    "copiers": 1297,
+    "copiers": 1302,
     "aumTier": 6,
     "aumTierDesc": "$2M-$5M"
    },
@@ -2950,7 +2943,7 @@
     },
     {
      "month": "2026-12",
-     "gain": -0.0055
+     "gain": -0.0053
     }
    ],
    "yearly": [
@@ -2972,15 +2965,11 @@
     },
     {
      "year": "2026",
-     "gain": 0.084696
+     "gain": 0.084914
     }
    ],
-   "totalGain": 1.110215,
+   "totalGain": 1.110639,
    "equityCurve": [
-    {
-     "date": "2025-11-15",
-     "equity": 1.0
-    },
     {
      "date": "2025-11-16",
      "equity": 0.9997
@@ -4576,6 +4565,10 @@
     {
      "date": "2026-12-19",
      "equity": 1.12733
+    },
+    {
+     "date": "2026-12-20",
+     "equity": 1.12756
     }
    ],
    "maxDrawdown400d": {
@@ -4584,65 +4577,65 @@
     "to": "2026-12-16"
    },
    "allocation": {
-    "date": "2026-12-20",
-    "cashPct": 0.7068,
-    "cashOfTotalEquityPct": 0.6805,
+    "date": "2026-12-22",
+    "cashPct": 0.6897,
+    "cashOfTotalEquityPct": 0.6641,
     "assets": [
      {
       "instrumentId": 1321,
       "symbol": "DIA.MC",
       "name": "Distribuidora Internacional de Alimentacion SA",
-      "valuePct": 0.0239,
+      "valuePct": 0.0237,
       "investedPct": 0.0125
      },
      {
       "instrumentId": 1330,
       "symbol": "IBE.MC",
       "name": "Iberdrola",
-      "valuePct": 0.0235,
+      "valuePct": 0.0234,
       "investedPct": 0.0154
-     },
-     {
-      "instrumentId": 1323,
-      "symbol": "ENG.MC",
-      "name": "Enagas",
-      "valuePct": 0.0206,
-      "investedPct": 0.0161
      },
      {
       "instrumentId": 1316,
       "symbol": "BBVA.MC",
       "name": "BBVA",
-      "valuePct": 0.0204,
+      "valuePct": 0.0206,
       "investedPct": 0.0105
+     },
+     {
+      "instrumentId": 1323,
+      "symbol": "ENG.MC",
+      "name": "Enagas",
+      "valuePct": 0.0193,
+      "investedPct": 0.0161
      },
      {
       "instrumentId": 7622,
       "symbol": "TEF.MC",
       "name": "Telefonica SA",
-      "valuePct": 0.019,
+      "valuePct": 0.0189,
       "investedPct": 0.0199
+     },
+     {
+      "instrumentId": 4307,
+      "symbol": "O",
+      "name": "Realty Income Corp",
+      "valuePct": 0.0188,
+      "investedPct": 0.0195
      },
      {
       "instrumentId": 9270,
       "symbol": "DLO",
       "name": "dLocal Ltd.",
-      "valuePct": 0.0176,
+      "valuePct": 0.0175,
       "investedPct": 0.0173
      },
      {
       "instrumentId": 2049,
       "symbol": "LGEN.L",
       "name": "Legal & General",
-      "valuePct": 0.0167,
+      "valuePct": 0.0168,
       "investedPct": 0.0137
-     },
-     {
-      "instrumentId": 4307,
-      "symbol": "O",
-      "name": "Realty Income Corp",
-      "valuePct": 0.0156,
-      "investedPct": 0.0163
      },
      {
       "instrumentId": 3063,
@@ -4652,6 +4645,13 @@
       "investedPct": 0.0174
      },
      {
+      "instrumentId": 1201,
+      "symbol": "BAS.DE",
+      "name": "BASF SE",
+      "valuePct": 0.0152,
+      "investedPct": 0.0155
+     },
+     {
       "instrumentId": 1484,
       "symbol": "PYPL",
       "name": "PayPal Holdings",
@@ -4659,24 +4659,17 @@
       "investedPct": 0.0157
      },
      {
-      "instrumentId": 1201,
-      "symbol": "BAS.DE",
-      "name": "BASF SE",
-      "valuePct": 0.0133,
-      "investedPct": 0.0136
-     },
-     {
       "instrumentId": 3040,
       "symbol": "SWDA.L",
       "name": "iShares Core MSCI World UCITS ETF",
-      "valuePct": 0.0128,
+      "valuePct": 0.0129,
       "investedPct": 0.0132
      },
      {
       "instrumentId": 2070,
       "symbol": "RIO.L",
       "name": "Rio Tinto",
-      "valuePct": 0.0112,
+      "valuePct": 0.0113,
       "investedPct": 0.0104
      },
      {
@@ -4694,17 +4687,24 @@
       "investedPct": 0.0074
      },
      {
+      "instrumentId": 2740,
+      "symbol": "BGEO.L",
+      "name": "Bank of Georgia Group PLC",
+      "valuePct": 0.0097,
+      "investedPct": 0.0093
+     },
+     {
       "instrumentId": 12200,
       "symbol": "ETOR",
       "name": "eToro Group LTD",
-      "valuePct": 0.0097,
+      "valuePct": 0.0096,
       "investedPct": 0.0187
      },
      {
       "instrumentId": 1339,
       "symbol": "REP.MC",
       "name": "Repsol",
-      "valuePct": 0.0089,
+      "valuePct": 0.0091,
       "investedPct": 0.0042
      },
      {
@@ -4718,14 +4718,14 @@
       "instrumentId": 12215,
       "symbol": "KLAR",
       "name": "Klarna Group plc",
-      "valuePct": 0.0077,
+      "valuePct": 0.0075,
       "investedPct": 0.0077
      },
      {
       "instrumentId": 2370,
       "symbol": "00857.HK",
       "name": "PetroChina Co Ltd",
-      "valuePct": 0.0074,
+      "valuePct": 0.0075,
       "investedPct": 0.0045
      },
      {
@@ -4734,13 +4734,6 @@
       "name": "Ping An Insurance",
       "valuePct": 0.006,
       "investedPct": 0.0065
-     },
-     {
-      "instrumentId": 2740,
-      "symbol": "BGEO.L",
-      "name": "Bank of Georgia Group PLC",
-      "valuePct": 0.006,
-      "investedPct": 0.0063
      },
      {
       "instrumentId": 1558,
@@ -4753,8 +4746,15 @@
       "instrumentId": 2339,
       "symbol": "0700.HK",
       "name": "Tencent",
-      "valuePct": 0.0054,
+      "valuePct": 0.0055,
       "investedPct": 0.0068
+     },
+     {
+      "instrumentId": 15495,
+      "symbol": "IVOA.DE",
+      "name": "iShares iBonds Dec 2028 Term ? Corp UCITS ETF",
+      "valuePct": 0.0043,
+      "investedPct": 0.0045
      },
      {
       "instrumentId": 15494,
@@ -4762,6 +4762,13 @@
       "name": "iShares iBonds Dec 2027 Term ? Corp UCITS ETF",
       "valuePct": 0.0043,
       "investedPct": 0.0045
+     },
+     {
+      "instrumentId": 15464,
+      "symbol": "D28A.L",
+      "name": "iShares iBonds Dec 2028 Term $ Corp UCITS ETF",
+      "valuePct": 0.0042,
+      "investedPct": 0.0044
      },
      {
       "instrumentId": 15463,
@@ -4774,14 +4781,14 @@
       "instrumentId": 9060,
       "symbol": "DOW",
       "name": "Dow Inc.",
-      "valuePct": 0.0036,
+      "valuePct": 0.0037,
       "investedPct": 0.0039
      },
      {
       "instrumentId": 2312,
       "symbol": "0992.HK",
       "name": "Lenovo Group",
-      "valuePct": 0.0034,
+      "valuePct": 0.0035,
       "investedPct": 0.0032
      }
     ]
